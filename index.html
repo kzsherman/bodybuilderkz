@@ -39,13 +39,22 @@
   "url": "https://bodybuilder.kz",
   "address": {
     "@type": "PostalAddress",
+    "streetAddress": "ул. Тимирязева 42, к3, ТРЦ Atakent Mall",
     "addressLocality": "Алматы",
     "addressRegion": "Алматинская область",
+    "postalCode": "050057",
     "addressCountry": "KZ"
   },
   "subOrganization": {
     "@type": "SportsActivityLocation",
-    "name": "Клуб CityGym Алматы"
+    "name": "Banzai Fitness (Atakent)",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "ул. Тимирязева 42, к3, ТРЦ Atakent Mall",
+      "addressLocality": "Алматы",
+      "postalCode": "050057",
+      "addressCountry": "KZ"
+    }
   },
   "priceRange": "$$",
   "sameAs": ["https://www.instagram.com/mstertrener"]
@@ -219,50 +228,7 @@
     <div class="order-1 lg:order-2 relative flex justify-center">
       <div class="absolute -inset-6 bg-gradient-to-tr from-amber/20 to-ember/10 rounded-[2.5rem] blur-2xl"></div>
       <div class="relative w-72 sm:w-96 lg:w-full max-w-md aspect-[2/3] rounded-[2rem] overflow-hidden border border-white/10 shadow-2xl">
-        <svg viewBox="0 0 400 600" preserveAspectRatio="xMidYMid slice" class="w-full h-full hero-photo-mask" role="img" aria-label="Мультяшная иллюстрация бодибилдера">
-          <defs>
-            <radialGradient id="bgGlow" cx="50%" cy="32%" r="70%">
-              <stop offset="0%" stop-color="#242424"/>
-              <stop offset="100%" stop-color="#121212"/>
-            </radialGradient>
-            <linearGradient id="bodyGrad" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" stop-color="#FFB300"/>
-              <stop offset="100%" stop-color="#FF6B00"/>
-            </linearGradient>
-          </defs>
-          <rect width="400" height="600" fill="url(#bgGlow)"/>
-
-          <!-- legs -->
-          <rect x="155" y="430" width="42" height="130" rx="18" fill="url(#bodyGrad)" stroke="#121212" stroke-width="6"/>
-          <rect x="203" y="430" width="42" height="130" rx="18" fill="url(#bodyGrad)" stroke="#121212" stroke-width="6"/>
-          <!-- shorts -->
-          <path d="M148 395 h104 q6 30 -4 45 q-48 22 -96 0 q-10 -15 -4 -45 z" fill="#1a1a1a" stroke="#121212" stroke-width="6"/>
-          <!-- torso -->
-          <path d="M158 255 q42 -18 84 0 q22 65 -8 145 h-68 q-30 -80 -8 -145 z" fill="url(#bodyGrad)" stroke="#121212" stroke-width="6"/>
-          <!-- abs -->
-          <line x1="200" y1="290" x2="200" y2="370" stroke="#121212" stroke-width="4" stroke-linecap="round"/>
-          <line x1="178" y1="305" x2="222" y2="305" stroke="#121212" stroke-width="4" stroke-linecap="round"/>
-          <line x1="178" y1="332" x2="222" y2="332" stroke="#121212" stroke-width="4" stroke-linecap="round"/>
-          <!-- shoulders -->
-          <circle cx="150" cy="248" r="34" fill="url(#bodyGrad)" stroke="#121212" stroke-width="6"/>
-          <circle cx="250" cy="248" r="34" fill="url(#bodyGrad)" stroke="#121212" stroke-width="6"/>
-          <!-- flexed arms -->
-          <path d="M122 248 q-42 -6 -50 -58 q-6 -32 20 -38 q26 -6 32 24 q22 8 28 46 z" fill="url(#bodyGrad)" stroke="#121212" stroke-width="6"/>
-          <path d="M278 248 q42 -6 50 -58 q6 -32 -20 -38 q-26 -6 -32 24 q-22 8 -28 46 z" fill="url(#bodyGrad)" stroke="#121212" stroke-width="6"/>
-          <!-- fists -->
-          <circle cx="98" cy="150" r="19" fill="url(#bodyGrad)" stroke="#121212" stroke-width="6"/>
-          <circle cx="302" cy="150" r="19" fill="url(#bodyGrad)" stroke="#121212" stroke-width="6"/>
-          <!-- neck -->
-          <rect x="184" y="215" width="32" height="34" fill="url(#bodyGrad)" stroke="#121212" stroke-width="4"/>
-          <!-- head -->
-          <circle cx="200" cy="182" r="46" fill="#ffcf8a" stroke="#121212" stroke-width="6"/>
-          <!-- sunglasses -->
-          <rect x="167" y="170" width="66" height="18" rx="9" fill="#121212"/>
-          <rect x="171" y="173" width="26" height="12" rx="6" fill="url(#bodyGrad)" opacity="0.85"/>
-          <rect x="203" y="173" width="26" height="12" rx="6" fill="url(#bodyGrad)" opacity="0.85"/>
-          <!-- smile -->
-          <path d="M183 204 q17 14 34 0" stroke="#121212" stroke-width="4" fill="none" stroke-linecap="round"/>
-        </svg>
+        <img src="assets/hero-bodybuilder.jpg" alt="Иллюстрация мощного бодибилдера в тренажёрном зале" class="w-full h-full object-cover hero-photo-mask" loading="eager">
         <div class="absolute inset-0 bg-gradient-to-t from-ink via-transparent to-transparent"></div>
         <div class="absolute bottom-4 left-4 right-4 bg-ink/70 backdrop-blur-md border border-white/10 rounded-2xl px-4 py-3">
           <p class="font-display text-xl tracking-wide" data-i18n="logo_text">ФитнессТренер</p>
@@ -545,6 +511,13 @@
             <p class="font-bold group-hover:text-amber transition">+7 708 350 3535</p>
           </div>
         </a>
+        <a href="https://maps.google.com/?q=Тимирязева+42+Atakent+Mall+Алматы" target="_blank" rel="noopener" class="flex items-center gap-4 group">
+          <div class="w-12 h-12 rounded-full bg-panel border border-white/10 flex items-center justify-center group-hover:border-amber transition">📍</div>
+          <div>
+            <p class="text-white/50 text-xs uppercase tracking-wide" data-i18n="ct_address_label">Место тренировок</p>
+            <p class="font-bold group-hover:text-amber transition" data-i18n="ct_address_value">Banzai Fitness (Atakent), ул. Тимирязева 42, к3, ТРЦ Atakent Mall, Алматы 050057</p>
+          </div>
+        </a>
         <a href="mailto:andrei1nazarov@gmail.com" class="flex items-center gap-4 group">
           <div class="w-12 h-12 rounded-full bg-panel border border-white/10 flex items-center justify-center group-hover:border-amber transition">✉️</div>
           <div>
@@ -598,7 +571,7 @@
         </button>
         <div class="faq-panel grid grid-rows-[0fr] transition-all duration-300">
           <div class="overflow-hidden">
-            <p class="px-6 pb-5 text-white/65 leading-relaxed" data-i18n="faq1_a">Индивидуальные занятия по фитнесу и бодибилдингу проходят на базе современного фитнес-клуба CityGym в Алматы. Тренер полностью контролирует вашу технику выполнения упражнений и составляет пошаговый план.</p>
+            <p class="px-6 pb-5 text-white/65 leading-relaxed" data-i18n="faq1_a">Индивидуальные занятия по фитнесу и бодибилдингу проходят в фитнес-клубе Banzai Fitness (Atakent) по адресу: ул. Тимирязева 42, к3, ТРЦ Atakent Mall, Алматы 050057. Тренер полностью контролирует вашу технику выполнения упражнений и составляет пошаговый план.</p>
           </div>
         </div>
       </div>
@@ -866,6 +839,7 @@ const dict = {
     ct_kicker: "Связаться", ct_title: "НАЧНЁМ ТРЕНИРОВАТЬСЯ?",
     ct_sub: "Оставьте заявку, и Андрей свяжется с вами, чтобы обсудить цели и составить программу тренировок.",
     ct_phone_label: "Телефон", ct_email_label: "Email", ct_insta_label: "Instagram", ct_web_label: "Сайт",
+    ct_address_label: "Место тренировок", ct_address_value: "Banzai Fitness (Atakent), ул. Тимирязева 42, к3, ТРЦ Atakent Mall, Алматы 050057",
     ct_form_name: "Ваше имя", ct_form_phone: "+7 (___) ___-__-__", ct_form_email: "Email (необязательно)", ct_form_msg: "Сообщение",
     ct_form_submit: "Отправить заявку", ct_success: "Спасибо! Заявка отправлена.",
     res_kicker: "Реальные истории", res_title: "РЕЗУЛЬТАТЫ КЛИЕНТОВ (ДО / ПОСЛЕ)",
@@ -875,7 +849,7 @@ const dict = {
     res_note: "Фото и видео результатов предоставляются по запросу на консультации",
     faq_kicker: "Вопросы и ответы", faq_title: "ЧАСТЫЕ ВОПРОСЫ",
     faq1_q: "Где проходят персональные тренировки с Андреем Назаровым в Алматы?",
-    faq1_a: "Индивидуальные занятия по фитнесу и бодибилдингу проходят на базе современного фитнес-клуба CityGym в Алматы. Тренер полностью контролирует вашу технику выполнения упражнений и составляет пошаговый план.",
+    faq1_a: "Индивидуальные занятия по фитнесу и бодибилдингу проходят в фитнес-клубе Banzai Fitness (Atakent) по адресу: ул. Тимирязева 42, к3, ТРЦ Atakent Mall, Алматы 050057. Тренер полностью контролирует вашу технику выполнения упражнений и составляет пошаговый план.",
     faq2_q: "Подходит ли программа тренировок для абсолютных новичков?",
     faq2_a: "Да, у Андрея богатый опыт работы как с профессиональными атлетами, так и с новичками в мужском и женском фитнесе. Программа подбирается индивидуально под ваш уровень подготовки и состояние здоровья.",
     faq3_q: "Входят ли рекомендации по правильному питанию в стоимость услуг?",
@@ -924,6 +898,7 @@ const dict = {
     ct_kicker: "Get in Touch", ct_title: "READY TO START TRAINING?",
     ct_sub: "Leave a request and Andrey will contact you to discuss your goals and build a training program.",
     ct_phone_label: "Phone", ct_email_label: "Email", ct_insta_label: "Instagram", ct_web_label: "Website",
+    ct_address_label: "Training location", ct_address_value: "Banzai Fitness (Atakent), 42 Timiryazev St., bldg. 3, Atakent Mall, Almaty 050057",
     ct_form_name: "Your name", ct_form_phone: "+7 (___) ___-__-__", ct_form_email: "Email (optional)", ct_form_msg: "Message",
     ct_form_submit: "Send request", ct_success: "Thank you! Your request has been sent.",
     res_kicker: "Real Stories", res_title: "CLIENT RESULTS (BEFORE / AFTER)",
@@ -933,7 +908,7 @@ const dict = {
     res_note: "Photo and video results are available on request during a consultation",
     faq_kicker: "FAQ", faq_title: "FREQUENTLY ASKED QUESTIONS",
     faq1_q: "Where do personal training sessions with Andrey Nazarov take place in Almaty?",
-    faq1_a: "Individual fitness and bodybuilding sessions take place at the modern CityGym fitness club in Almaty. The coach fully supervises your exercise technique and builds a step-by-step plan.",
+    faq1_a: "Individual fitness and bodybuilding sessions take place at Banzai Fitness (Atakent): 42 Timiryazev St., bldg. 3, Atakent Mall, Almaty 050057. The coach fully supervises your exercise technique and builds a step-by-step plan.",
     faq2_q: "Is the training program suitable for absolute beginners?",
     faq2_a: "Yes, Andrey has extensive experience working with both professional athletes and beginners in men's and women's fitness. The program is tailored individually to your fitness level and health condition.",
     faq3_q: "Are nutrition recommendations included in the price?",
