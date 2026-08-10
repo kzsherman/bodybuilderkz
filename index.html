@@ -130,8 +130,8 @@
 <header class="fixed top-0 left-0 w-full z-50 backdrop-blur-md bg-ink/80 border-b border-white/5">
   <div class="max-w-7xl mx-auto px-5 md:px-8 h-16 md:h-20 flex items-center justify-between">
     <div class="flex items-center gap-3">
-      <a href="#hero" class="font-display text-2xl md:text-3xl tracking-wider">
-        NAZAROV
+      <a href="#hero" class="font-display text-2xl md:text-3xl tracking-wider" data-i18n="logo_text">
+        ФитнессТренер
       </a>
       <a href="https://wa.me/77012282118" target="_blank" rel="noopener" aria-label="WhatsApp +7 701 228 2118" class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#25D366]/15 border border-[#25D366]/40 text-[#25D366] hover:bg-[#25D366] hover:text-ink transition">
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-4 h-4">
@@ -185,14 +185,11 @@
 
   <div class="max-w-7xl mx-auto px-5 md:px-8 grid lg:grid-cols-2 gap-10 lg:gap-4 items-center relative">
     <div class="order-2 lg:order-1 text-center lg:text-left">
-      <span class="inline-block text-xs md:text-sm font-bold tracking-[0.2em] uppercase text-amber border border-amber/40 rounded-full px-4 py-1.5 mb-6" data-i18n="hero_badge">
-        Абсолютный чемпион Казахстана
-      </span>
       <h1 class="font-display text-5xl sm:text-6xl lg:text-7xl leading-[0.95] mb-6" data-i18n="hero_title">
         ТВОЯ ЛУЧШАЯ<br>ФОРМА <span class="text-gradient">НАЧИНАЕТСЯ</span> ЗДЕСЬ
       </h1>
       <p class="text-white/70 text-base md:text-lg max-w-xl mx-auto lg:mx-0 mb-9" data-i18n="hero_sub">
-        Андрей Назаров — мастер по бодибилдингу и мастер спорта по тяжёлой атлетике. Более 20 лет опыта в персональном тренинге, гиревом спорте и пауэрлифтинге. Индивидуальные программы для мужчин и женщин любого уровня подготовки.
+        Мастер спорта по бодибилдингу, трёхкратный абсолютный чемпион Казахстана по бодибилдингу. Американский сертификат фитнес-тренера WEIDER. Российский сертификат фитнес-тренера (бодибилдинг) IRONMAN. Более 20 лет опыта работы тренером. Индивидуальные программы тренировок и питания для мужчин и женщин любого уровня подготовки.
       </p>
       <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
         <a href="#quiz" class="bg-gradient-amber text-ink font-extrabold rounded-full px-8 py-4 text-center hover:scale-[1.03] transition shadow-lg shadow-amber/20" data-i18n="hero_cta_primary">
@@ -221,11 +218,54 @@
 
     <div class="order-1 lg:order-2 relative flex justify-center">
       <div class="absolute -inset-6 bg-gradient-to-tr from-amber/20 to-ember/10 rounded-[2.5rem] blur-2xl"></div>
-      <div class="relative w-72 sm:w-96 lg:w-full max-w-md rounded-[2rem] overflow-hidden border border-white/10 shadow-2xl">
-        <img src="assets/andrey.jpg" alt="Андрей Назаров — персональный фитнес-тренер по бодибилдингу в Алматы, мастер спорта" class="w-full h-full object-cover hero-photo-mask" loading="eager">
+      <div class="relative w-72 sm:w-96 lg:w-full max-w-md aspect-[2/3] rounded-[2rem] overflow-hidden border border-white/10 shadow-2xl">
+        <svg viewBox="0 0 400 600" preserveAspectRatio="xMidYMid slice" class="w-full h-full hero-photo-mask" role="img" aria-label="Мультяшная иллюстрация бодибилдера">
+          <defs>
+            <radialGradient id="bgGlow" cx="50%" cy="32%" r="70%">
+              <stop offset="0%" stop-color="#242424"/>
+              <stop offset="100%" stop-color="#121212"/>
+            </radialGradient>
+            <linearGradient id="bodyGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#FFB300"/>
+              <stop offset="100%" stop-color="#FF6B00"/>
+            </linearGradient>
+          </defs>
+          <rect width="400" height="600" fill="url(#bgGlow)"/>
+
+          <!-- legs -->
+          <rect x="155" y="430" width="42" height="130" rx="18" fill="url(#bodyGrad)" stroke="#121212" stroke-width="6"/>
+          <rect x="203" y="430" width="42" height="130" rx="18" fill="url(#bodyGrad)" stroke="#121212" stroke-width="6"/>
+          <!-- shorts -->
+          <path d="M148 395 h104 q6 30 -4 45 q-48 22 -96 0 q-10 -15 -4 -45 z" fill="#1a1a1a" stroke="#121212" stroke-width="6"/>
+          <!-- torso -->
+          <path d="M158 255 q42 -18 84 0 q22 65 -8 145 h-68 q-30 -80 -8 -145 z" fill="url(#bodyGrad)" stroke="#121212" stroke-width="6"/>
+          <!-- abs -->
+          <line x1="200" y1="290" x2="200" y2="370" stroke="#121212" stroke-width="4" stroke-linecap="round"/>
+          <line x1="178" y1="305" x2="222" y2="305" stroke="#121212" stroke-width="4" stroke-linecap="round"/>
+          <line x1="178" y1="332" x2="222" y2="332" stroke="#121212" stroke-width="4" stroke-linecap="round"/>
+          <!-- shoulders -->
+          <circle cx="150" cy="248" r="34" fill="url(#bodyGrad)" stroke="#121212" stroke-width="6"/>
+          <circle cx="250" cy="248" r="34" fill="url(#bodyGrad)" stroke="#121212" stroke-width="6"/>
+          <!-- flexed arms -->
+          <path d="M122 248 q-42 -6 -50 -58 q-6 -32 20 -38 q26 -6 32 24 q22 8 28 46 z" fill="url(#bodyGrad)" stroke="#121212" stroke-width="6"/>
+          <path d="M278 248 q42 -6 50 -58 q6 -32 -20 -38 q-26 -6 -32 24 q-22 8 -28 46 z" fill="url(#bodyGrad)" stroke="#121212" stroke-width="6"/>
+          <!-- fists -->
+          <circle cx="98" cy="150" r="19" fill="url(#bodyGrad)" stroke="#121212" stroke-width="6"/>
+          <circle cx="302" cy="150" r="19" fill="url(#bodyGrad)" stroke="#121212" stroke-width="6"/>
+          <!-- neck -->
+          <rect x="184" y="215" width="32" height="34" fill="url(#bodyGrad)" stroke="#121212" stroke-width="4"/>
+          <!-- head -->
+          <circle cx="200" cy="182" r="46" fill="#ffcf8a" stroke="#121212" stroke-width="6"/>
+          <!-- sunglasses -->
+          <rect x="167" y="170" width="66" height="18" rx="9" fill="#121212"/>
+          <rect x="171" y="173" width="26" height="12" rx="6" fill="url(#bodyGrad)" opacity="0.85"/>
+          <rect x="203" y="173" width="26" height="12" rx="6" fill="url(#bodyGrad)" opacity="0.85"/>
+          <!-- smile -->
+          <path d="M183 204 q17 14 34 0" stroke="#121212" stroke-width="4" fill="none" stroke-linecap="round"/>
+        </svg>
         <div class="absolute inset-0 bg-gradient-to-t from-ink via-transparent to-transparent"></div>
         <div class="absolute bottom-4 left-4 right-4 bg-ink/70 backdrop-blur-md border border-white/10 rounded-2xl px-4 py-3">
-          <p class="font-display text-xl tracking-wide">АНДРЕЙ НАЗАРОВ</p>
+          <p class="font-display text-xl tracking-wide" data-i18n="logo_text">ФитнессТренер</p>
           <p class="text-xs text-amber uppercase tracking-wide" data-i18n="hero_photo_caption">Мастер по бодибилдингу</p>
         </div>
       </div>
@@ -274,16 +314,6 @@
         <p class="font-semibold" data-i18n="ach6_title">Мастер спорта по тяжёлой атлетике</p>
       </div>
     </div>
-  </div>
-</section>
-
-<!-- ============ ABOUT / PROFILE ============ -->
-<section class="py-16 border-t border-white/5">
-  <div class="max-w-4xl mx-auto px-5 md:px-8 text-center reveal">
-    <p class="text-amber text-xs md:text-sm font-bold uppercase tracking-[0.25em] mb-4" data-i18n="about_kicker">О тренере</p>
-    <p class="text-xl md:text-2xl leading-relaxed text-white/85 font-medium" data-i18n="about_text">
-      Мастер по бодибилдингу и мастер спорта по тяжёлой атлетике. Богатый опыт тренировок в гиревом спорте и пауэрлифтинге. Большой опыт работы личным тренером как в мужском, так и в женском фитнесе и бодибилдинге — Андрей помогает клиентам достигать результата безопасно и системно.
-    </p>
   </div>
 </section>
 
@@ -461,37 +491,37 @@
     <div class="grid md:grid-cols-2 gap-6">
       <div class="reveal bg-panel border border-white/10 rounded-3xl overflow-hidden hover:border-amber/50 transition">
         <div class="grid grid-cols-2">
-          <div class="aspect-[3/4] bg-panel2 flex flex-col items-center justify-center gap-2 border-r border-white/10">
-            <span class="text-white/30 text-3xl">📷</span>
-            <span class="text-white/40 text-xs font-bold uppercase tracking-widest" data-i18n="res_before">До</span>
+          <div class="relative aspect-[3/4] border-r border-white/10 overflow-hidden">
+            <img src="assets/erzhan-before.jpg" alt="Ержан — до трансформации тела" class="w-full h-full object-cover">
+            <span class="absolute bottom-2 left-2 bg-ink/70 backdrop-blur-sm text-white/80 text-[10px] font-bold uppercase tracking-widest px-2 py-1 rounded-full" data-i18n="res_before">До</span>
           </div>
-          <div class="aspect-[3/4] bg-gradient-to-br from-amber/15 to-ember/10 flex flex-col items-center justify-center gap-2">
-            <span class="text-amber text-3xl">📷</span>
-            <span class="text-amber text-xs font-bold uppercase tracking-widest" data-i18n="res_after">После</span>
+          <div class="relative aspect-[3/4] overflow-hidden">
+            <img src="assets/erzhan-after.jpg" alt="Ержан — после трансформации тела" class="w-full h-full object-cover">
+            <span class="absolute bottom-2 left-2 bg-amber text-ink text-[10px] font-bold uppercase tracking-widest px-2 py-1 rounded-full" data-i18n="res_after">После</span>
           </div>
         </div>
         <div class="p-6">
-          <p class="font-bold text-lg mb-1" data-i18n="res1_name">Михаил, 32 года</p>
-          <p class="text-white/50 text-sm mb-3" data-i18n="res1_goal">Цель: Набор массы</p>
-          <p class="text-white/70 text-sm leading-relaxed" data-i18n="res1_result">Результат: +8 кг качественной мышечной массы за 5 месяцев работы по индивидуальной программе.</p>
+          <p class="font-bold text-lg mb-1" data-i18n="res1_name">Ержан, 35 лет</p>
+          <p class="text-white/50 text-sm mb-3" data-i18n="res1_goal">Цель: Похудение и трансформация тела</p>
+          <p class="text-white/70 text-sm leading-relaxed" data-i18n="res1_result">Результат: значительное снижение веса, рост выносливости и качественная трансформация телосложения по индивидуальной программе тренировок и питания.</p>
         </div>
       </div>
 
       <div class="reveal bg-panel border border-white/10 rounded-3xl overflow-hidden hover:border-amber/50 transition">
         <div class="grid grid-cols-2">
-          <div class="aspect-[3/4] bg-panel2 flex flex-col items-center justify-center gap-2 border-r border-white/10">
-            <span class="text-white/30 text-3xl">📷</span>
-            <span class="text-white/40 text-xs font-bold uppercase tracking-widest" data-i18n="res_before">До</span>
+          <div class="relative aspect-[3/4] border-r border-white/10 overflow-hidden">
+            <img src="assets/alexandra-before.jpg" alt="Александра — до тренировок с тренером" class="w-full h-full object-cover">
+            <span class="absolute bottom-2 left-2 bg-ink/70 backdrop-blur-sm text-white/80 text-[10px] font-bold uppercase tracking-widest px-2 py-1 rounded-full" data-i18n="res_before">До</span>
           </div>
-          <div class="aspect-[3/4] bg-gradient-to-br from-amber/15 to-ember/10 flex flex-col items-center justify-center gap-2">
-            <span class="text-amber text-3xl">📷</span>
-            <span class="text-amber text-xs font-bold uppercase tracking-widest" data-i18n="res_after">После</span>
+          <div class="relative aspect-[3/4] overflow-hidden">
+            <img src="assets/alexandra-after.jpg" alt="Александра — результат набора мышечной массы" class="w-full h-full object-cover">
+            <span class="absolute bottom-2 left-2 bg-amber text-ink text-[10px] font-bold uppercase tracking-widest px-2 py-1 rounded-full" data-i18n="res_after">После</span>
           </div>
         </div>
         <div class="p-6">
-          <p class="font-bold text-lg mb-1" data-i18n="res2_name">Елена, 28 лет</p>
-          <p class="text-white/50 text-sm mb-3" data-i18n="res2_goal">Цель: Похудение и рельеф</p>
-          <p class="text-white/70 text-sm leading-relaxed" data-i18n="res2_result">Результат: Избавление от 12 кг лишнего веса, укрепление мышечного корсета и коррекция фигуры.</p>
+          <p class="font-bold text-lg mb-1" data-i18n="res2_name">Александра, 23 года</p>
+          <p class="text-white/50 text-sm mb-3" data-i18n="res2_goal">Цель: Набор мышечной массы</p>
+          <p class="text-white/70 text-sm leading-relaxed" data-i18n="res2_result">Результат: укрепление мышечного корсета, рост силовых показателей и качественная трансформация фигуры за счёт силовых тренировок и сбалансированного питания.</p>
         </div>
       </div>
     </div>
@@ -603,8 +633,7 @@
 <!-- ============ FOOTER ============ -->
 <footer class="border-t border-white/10 py-12">
   <div class="max-w-7xl mx-auto px-5 md:px-8">
-    <div class="flex flex-col md:flex-row justify-between items-center gap-6 mb-8">
-      <a href="#hero" class="font-display text-2xl tracking-wider">NAZAROV</a>
+    <div class="flex flex-col md:flex-row justify-center items-center gap-6 mb-8">
       <div class="flex items-center gap-6 text-sm font-semibold">
         <a href="tel:+77083503535" class="hover:text-amber transition">+7 708 350 3535</a>
         <a href="mailto:andrei1nazarov@gmail.com" class="hover:text-amber transition">andrei1nazarov@gmail.com</a>
@@ -798,9 +827,10 @@ contactForm.addEventListener('submit', async (e) => {
 const dict = {
   ru: {
     nav_achievements: "Титулы", nav_experience: "Опыт", nav_quiz: "Тест", nav_services: "Программы", nav_contact: "Контакты", nav_cta: "Начать",
+    logo_text: "ФитнессТренер",
     hero_badge: "Абсолютный чемпион Казахстана",
     hero_title: "ТВОЯ ЛУЧШАЯ ФОРМА НАЧИНАЕТСЯ ЗДЕСЬ",
-    hero_sub: "Андрей Назаров — мастер по бодибилдингу и мастер спорта по тяжёлой атлетике. Более 20 лет опыта в персональном тренинге, гиревом спорте и пауэрлифтинге. Индивидуальные программы для мужчин и женщин любого уровня подготовки.",
+    hero_sub: "Мастер спорта по бодибилдингу, трёхкратный абсолютный чемпион Казахстана по бодибилдингу. Американский сертификат фитнес-тренера WEIDER. Российский сертификат фитнес-тренера (бодибилдинг) IRONMAN. Более 20 лет опыта работы тренером. Индивидуальные программы тренировок и питания для мужчин и женщин любого уровня подготовки.",
     hero_cta_primary: "Пройти тест и подобрать программу",
     hero_cta_secondary: "Instagram @mstertrener",
     hero_stat1: "лет опыта", hero_stat2: "первый титул чемпиона", hero_stat3: "индивидуальный подход",
@@ -840,8 +870,8 @@ const dict = {
     ct_form_submit: "Отправить заявку", ct_success: "Спасибо! Заявка отправлена.",
     res_kicker: "Реальные истории", res_title: "РЕЗУЛЬТАТЫ КЛИЕНТОВ (ДО / ПОСЛЕ)",
     res_before: "До", res_after: "После",
-    res1_name: "Михаил, 32 года", res1_goal: "Цель: Набор массы", res1_result: "Результат: +8 кг качественной мышечной массы за 5 месяцев работы по индивидуальной программе.",
-    res2_name: "Елена, 28 лет", res2_goal: "Цель: Похудение и рельеф", res2_result: "Результат: Избавление от 12 кг лишнего веса, укрепление мышечного корсета и коррекция фигуры.",
+    res1_name: "Ержан, 35 лет", res1_goal: "Цель: Похудение и трансформация тела", res1_result: "Результат: значительное снижение веса, рост выносливости и качественная трансформация телосложения по индивидуальной программе тренировок и питания.",
+    res2_name: "Александра, 23 года", res2_goal: "Цель: Набор мышечной массы", res2_result: "Результат: укрепление мышечного корсета, рост силовых показателей и качественная трансформация фигуры за счёт силовых тренировок и сбалансированного питания.",
     res_note: "Фото и видео результатов предоставляются по запросу на консультации",
     faq_kicker: "Вопросы и ответы", faq_title: "ЧАСТЫЕ ВОПРОСЫ",
     faq1_q: "Где проходят персональные тренировки с Андреем Назаровым в Алматы?",
@@ -855,9 +885,10 @@ const dict = {
   },
   en: {
     nav_achievements: "Achievements", nav_experience: "Experience", nav_quiz: "Quiz", nav_services: "Programs", nav_contact: "Contact", nav_cta: "Start",
+    logo_text: "FitnessTrainer",
     hero_badge: "Absolute Champion of Kazakhstan",
     hero_title: "YOUR BEST SHAPE STARTS HERE",
-    hero_sub: "Andrey Nazarov is a bodybuilding master and Master of Sports in weightlifting. 20+ years of experience in personal training, kettlebell sport, and powerlifting. Individual programs for men and women of any level.",
+    hero_sub: "Master of Sports in bodybuilding, three-time Absolute Champion of Kazakhstan in bodybuilding. American WEIDER fitness trainer certificate. Russian IRONMAN (bodybuilding) fitness trainer certificate. Over 20 years of experience as a coach. Individual training and nutrition programs for men and women of any fitness level.",
     hero_cta_primary: "Take the quiz to get your program",
     hero_cta_secondary: "Instagram @mstertrener",
     hero_stat1: "years of experience", hero_stat2: "first champion title", hero_stat3: "individual approach",
@@ -897,8 +928,8 @@ const dict = {
     ct_form_submit: "Send request", ct_success: "Thank you! Your request has been sent.",
     res_kicker: "Real Stories", res_title: "CLIENT RESULTS (BEFORE / AFTER)",
     res_before: "Before", res_after: "After",
-    res1_name: "Mikhail, 32", res1_goal: "Goal: Muscle gain", res1_result: "Result: +8 kg of quality muscle mass in 5 months on an individual program.",
-    res2_name: "Elena, 28", res2_goal: "Goal: Weight loss & toning", res2_result: "Result: Lost 12 kg, strengthened core muscles, and improved body composition.",
+    res1_name: "Erzhan, 35", res1_goal: "Goal: Weight loss & body transformation", res1_result: "Result: significant weight loss, improved endurance, and a quality body transformation through an individual training and nutrition program.",
+    res2_name: "Alexandra, 23", res2_goal: "Goal: Muscle gain", res2_result: "Result: stronger core muscles, improved strength performance, and a quality physique transformation through strength training and balanced nutrition.",
     res_note: "Photo and video results are available on request during a consultation",
     faq_kicker: "FAQ", faq_title: "FREQUENTLY ASKED QUESTIONS",
     faq1_q: "Where do personal training sessions with Andrey Nazarov take place in Almaty?",
