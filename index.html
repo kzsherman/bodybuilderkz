@@ -2,8 +2,17 @@
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Персональный тренер Андрей Назаров | Бодибилдинг и Фитнес в Алматы bodybuilder.kz</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Фитнесс тренер с американским сертификатом в Алматы. Дорого.</title>
+
+<!-- Critical layout guard: applies at first paint, before the Tailwind CDN finishes.
+     Prevents full-size images from widening the layout viewport, which made in-app
+     browsers (Instagram/Facebook) shrink-to-fit the page and leave a black band. -->
+<style>
+  html, body { max-width: 100%; overflow-x: hidden; }
+  img, svg, video, canvas, iframe, table { max-width: 100%; }
+  img { height: auto; }
+</style>
 <meta name="description" content="Услуги личного тренера Андрея Назарова в Алматы. Профессиональный фитнес-коуч, мастер спорта по тяжелой атлетике, абсолютный чемпион Казахстана. Индивидуальные программы похудения и набора мышечной массы.">
 <meta name="keywords" content="фитнес тренер алматы, персональный тренер бодибилдинг казахстан, андрей назаров бодибилдинг, похудение алматы, подготовка к соревнованиям фитнес, bodybuilder kz">
 <meta name="author" content="Андрей Назаров">
@@ -138,48 +147,59 @@
 <!-- ============ NAV ============ -->
 <header class="fixed top-0 left-0 w-full z-50 backdrop-blur-md bg-ink/80 border-b border-white/5">
   <div class="max-w-7xl mx-auto px-5 md:px-8 h-16 md:h-20 flex items-center justify-between">
-    <div class="flex items-center gap-3">
-      <a href="#hero" class="font-display text-2xl md:text-3xl tracking-wider" data-i18n="logo_text">
+    <div class="flex items-center gap-1.5 sm:gap-2 md:gap-3 min-w-0">
+      <button id="menuBtn" aria-label="Меню" aria-expanded="false" aria-controls="mobileMenu" class="xl:hidden w-9 h-9 sm:w-10 sm:h-10 -ml-1 shrink-0 flex flex-col justify-center items-center gap-1.5">
+        <span class="block w-6 h-0.5 bg-white"></span>
+        <span class="block w-6 h-0.5 bg-white"></span>
+        <span class="block w-6 h-0.5 bg-white"></span>
+      </button>
+      <a href="#hero" class="font-display text-base sm:text-2xl md:text-3xl tracking-wider truncate min-w-0" data-i18n="logo_text">
         ФитнессТренер
       </a>
-      <a href="https://wa.me/77012282118" target="_blank" rel="noopener" aria-label="WhatsApp +7 701 228 2118" class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#25D366]/15 border border-[#25D366]/40 text-[#25D366] hover:bg-[#25D366] hover:text-ink transition">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-4 h-4">
+      <a href="tel:+77083503535" aria-label="Позвонить +7 708 350 3535" class="inline-flex items-center justify-center w-10 h-10 sm:w-11 sm:h-11 md:w-12 md:h-12 shrink-0 rounded-full bg-amber/15 border border-amber/40 text-amber hover:bg-gradient-amber hover:text-ink hover:border-transparent transition">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5 sm:w-6 sm:h-6 md:w-7 md:h-7">
+          <path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.24.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2z"/>
+        </svg>
+      </a>
+      <a href="https://wa.me/77012282118" target="_blank" rel="noopener" aria-label="WhatsApp +7 701 228 2118" class="inline-flex items-center justify-center w-10 h-10 sm:w-11 sm:h-11 md:w-12 md:h-12 shrink-0 rounded-full bg-[#25D366]/15 border border-[#25D366]/40 text-[#25D366] hover:bg-[#25D366] hover:text-ink transition">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5 sm:w-6 sm:h-6 md:w-7 md:h-7">
           <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
           <path d="M12.004 2c-5.514 0-9.997 4.483-9.997 9.997 0 1.763.462 3.484 1.34 5.001L2 22l5.13-1.335a9.958 9.958 0 0 0 4.874 1.243h.004c5.514 0 9.997-4.483 9.997-9.997C22.005 6.483 17.522 2 12.004 2zm0 18.191h-.003a8.19 8.19 0 0 1-4.17-1.142l-.299-.177-3.045.793.813-2.968-.195-.305a8.18 8.18 0 0 1-1.256-4.4c0-4.524 3.68-8.203 8.208-8.203 2.192 0 4.253.854 5.802 2.404a8.15 8.15 0 0 1 2.403 5.803c0 4.524-3.68 8.195-8.258 8.195z"/>
         </svg>
       </a>
+      <a href="https://www.instagram.com/mstertrener" target="_blank" rel="noopener" aria-label="Instagram Андрея Назарова @mstertrener" class="group/ig inline-flex items-center justify-center w-10 h-10 sm:w-11 sm:h-11 md:w-12 md:h-12 shrink-0 rounded-full bg-[#E1306C]/15 border border-[#E1306C]/40 text-[#E1306C] hover:text-white hover:border-transparent hover:bg-gradient-to-tr hover:from-[#F9CE34] hover:via-[#EE2A7B] hover:to-[#6228D7] transition">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5 sm:w-6 sm:h-6 md:w-7 md:h-7">
+          <path d="M12 2.163c3.204 0 3.584.012 4.85.07 1.17.053 1.805.249 2.227.415.56.217.96.477 1.38.896.42.42.68.82.896 1.38.166.422.362 1.057.415 2.227.058 1.266.07 1.646.07 4.85s-.012 3.584-.07 4.85c-.053 1.17-.249 1.805-.415 2.227a3.72 3.72 0 0 1-.896 1.38c-.42.42-.82.68-1.38.896-.422.166-1.057.362-2.227.415-1.266.058-1.646.07-4.85.07s-3.584-.012-4.85-.07c-1.17-.053-1.805-.249-2.227-.415a3.72 3.72 0 0 1-1.38-.896 3.72 3.72 0 0 1-.896-1.38c-.166-.422-.362-1.057-.415-2.227-.058-1.266-.07-1.646-.07-4.85s.012-3.584.07-4.85c.053-1.17.249-1.805.415-2.227.217-.56.477-.96.896-1.38.42-.42.82-.68 1.38-.896.422-.166 1.057-.362 2.227-.415 1.266-.058 1.646-.07 4.85-.07zM12 0C8.741 0 8.332.014 7.052.072 5.775.13 4.902.333 4.14.63a5.88 5.88 0 0 0-2.126 1.384A5.88 5.88 0 0 0 .63 4.14C.333 4.902.13 5.775.072 7.052.014 8.332 0 8.741 0 12s.014 3.668.072 4.948c.058 1.277.261 2.15.558 2.912a5.88 5.88 0 0 0 1.384 2.126 5.88 5.88 0 0 0 2.126 1.384c.762.297 1.635.5 2.912.558C8.332 23.986 8.741 24 12 24s3.668-.014 4.948-.072c1.277-.058 2.15-.261 2.912-.558a5.88 5.88 0 0 0 2.126-1.384 5.88 5.88 0 0 0 1.384-2.126c.297-.762.5-1.635.558-2.912C23.986 15.668 24 15.259 24 12s-.014-3.668-.072-4.948c-.058-1.277-.261-2.15-.558-2.912a5.88 5.88 0 0 0-1.384-2.126A5.88 5.88 0 0 0 19.86.63c-.762-.297-1.635-.5-2.912-.558C15.668.014 15.259 0 12 0z"/>
+          <path d="M12 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8z"/>
+          <circle cx="18.406" cy="5.594" r="1.44"/>
+        </svg>
+      </a>
     </div>
 
-    <nav class="hidden lg:flex items-center gap-8 text-sm font-semibold uppercase tracking-wide">
+    <nav class="hidden xl:flex items-center gap-6 shrink-0 mx-4 text-sm font-semibold uppercase tracking-wide">
       <a href="#achievements" class="nav-link" data-i18n="nav_achievements">Титулы</a>
       <a href="#timeline" class="nav-link" data-i18n="nav_experience">Опыт</a>
       <a href="#quiz" class="nav-link" data-i18n="nav_quiz">Тест</a>
       <a href="#services" class="nav-link" data-i18n="nav_services">Программы</a>
+      <a href="#certificates" class="nav-link" data-i18n="nav_certificates">Сертификаты</a>
       <a href="#contact" class="nav-link" data-i18n="nav_contact">Контакты</a>
     </nav>
 
-    <div class="flex items-center gap-3">
+    <div class="flex items-center gap-2 md:gap-3 shrink-0">
       <button id="langToggle" class="hidden sm:inline-flex items-center gap-1 text-xs font-bold border border-white/20 rounded-full px-3 py-1.5 hover:border-amber hover:text-amber transition">
         <span id="langToggleLabel">EN</span>
       </button>
-      <a href="tel:+77083503535" class="hidden md:inline-flex items-center gap-2 text-sm font-bold border border-white/20 rounded-full px-4 py-2 hover:border-amber hover:text-amber transition">
-        +7 708 350 3535
-      </a>
-      <a href="#quiz" class="bg-gradient-amber text-ink text-sm font-extrabold rounded-full px-4 md:px-5 py-2 md:py-2.5 hover:opacity-90 transition" data-i18n="nav_cta">Начать</a>
-      <button id="menuBtn" class="lg:hidden w-9 h-9 flex flex-col justify-center items-center gap-1.5">
-        <span class="block w-6 h-0.5 bg-white"></span>
-        <span class="block w-6 h-0.5 bg-white"></span>
-        <span class="block w-6 h-0.5 bg-white"></span>
-      </button>
+      <a href="#quiz" class="hidden sm:inline-block bg-gradient-amber text-ink text-xs sm:text-sm font-extrabold rounded-full px-3 sm:px-4 md:px-5 py-2 md:py-2.5 shrink-0 whitespace-nowrap hover:opacity-90 transition" data-i18n="nav_cta">Начать</a>
     </div>
   </div>
 
   <!-- Mobile menu -->
-  <div id="mobileMenu" class="lg:hidden hidden bg-panel border-t border-white/10 px-6 py-6 flex flex-col gap-5 text-sm font-semibold uppercase">
+  <div id="mobileMenu" class="xl:hidden hidden bg-panel border-t border-white/10 px-6 py-6 flex flex-col gap-5 text-sm font-semibold uppercase">
     <a href="#achievements" class="mobile-link" data-i18n="nav_achievements">Титулы</a>
     <a href="#timeline" class="mobile-link" data-i18n="nav_experience">Опыт</a>
     <a href="#quiz" class="mobile-link" data-i18n="nav_quiz">Тест</a>
     <a href="#services" class="mobile-link" data-i18n="nav_services">Программы</a>
+    <a href="#certificates" class="mobile-link" data-i18n="nav_certificates">Сертификаты</a>
     <a href="#contact" class="mobile-link" data-i18n="nav_contact">Контакты</a>
     <a href="tel:+77083503535" class="text-amber">+7 708 350 3535</a>
   </div>
@@ -228,7 +248,7 @@
     <div class="order-1 lg:order-2 relative flex justify-center">
       <div class="absolute -inset-6 bg-gradient-to-tr from-amber/20 to-ember/10 rounded-[2.5rem] blur-2xl"></div>
       <div class="relative w-72 sm:w-96 lg:w-full max-w-md aspect-[2/3] rounded-[2rem] overflow-hidden border border-white/10 shadow-2xl">
-        <img src="assets/hero-bodybuilder.jpg" alt="Иллюстрация мощного бодибилдера в тренажёрном зале" class="w-full h-full object-cover hero-photo-mask" loading="eager">
+        <img src="assets/hero-bodybuilder.jpg" width="800" height="1422" fetchpriority="high" decoding="async" alt="Иллюстрация мощного бодибилдера в тренажёрном зале" class="w-full h-full object-cover hero-photo-mask" loading="eager">
         <div class="absolute inset-0 bg-gradient-to-t from-ink via-transparent to-transparent"></div>
         <div class="absolute bottom-4 left-4 right-4 bg-ink/70 backdrop-blur-md border border-white/10 rounded-2xl px-4 py-3">
           <p class="font-display text-xl tracking-wide" data-i18n="logo_text">ФитнессТренер</p>
@@ -458,11 +478,11 @@
       <div class="reveal bg-panel border border-white/10 rounded-3xl overflow-hidden hover:border-amber/50 transition">
         <div class="grid grid-cols-2">
           <div class="relative aspect-[3/4] border-r border-white/10 overflow-hidden">
-            <img src="assets/erzhan-before.jpg" alt="Ержан — до трансформации тела" class="w-full h-full object-cover">
+            <img src="assets/erzhan-before.jpg" width="600" height="1218" loading="lazy" decoding="async" alt="Ержан — до трансформации тела" class="w-full h-full object-cover">
             <span class="absolute bottom-2 left-2 bg-ink/70 backdrop-blur-sm text-white/80 text-[10px] font-bold uppercase tracking-widest px-2 py-1 rounded-full" data-i18n="res_before">До</span>
           </div>
           <div class="relative aspect-[3/4] overflow-hidden">
-            <img src="assets/erzhan-after.jpg" alt="Ержан — после трансформации тела" class="w-full h-full object-cover">
+            <img src="assets/erzhan-after.jpg" width="600" height="1218" loading="lazy" decoding="async" alt="Ержан — после трансформации тела" class="w-full h-full object-cover">
             <span class="absolute bottom-2 left-2 bg-amber text-ink text-[10px] font-bold uppercase tracking-widest px-2 py-1 rounded-full" data-i18n="res_after">После</span>
           </div>
         </div>
@@ -476,11 +496,11 @@
       <div class="reveal bg-panel border border-white/10 rounded-3xl overflow-hidden hover:border-amber/50 transition">
         <div class="grid grid-cols-2">
           <div class="relative aspect-[3/4] border-r border-white/10 overflow-hidden">
-            <img src="assets/alexandra-before.jpg" alt="Александра — до тренировок с тренером" class="w-full h-full object-cover">
+            <img src="assets/alexandra-before.jpg" width="600" height="913" loading="lazy" decoding="async" alt="Александра — до тренировок с тренером" class="w-full h-full object-cover">
             <span class="absolute bottom-2 left-2 bg-ink/70 backdrop-blur-sm text-white/80 text-[10px] font-bold uppercase tracking-widest px-2 py-1 rounded-full" data-i18n="res_before">До</span>
           </div>
           <div class="relative aspect-[3/4] overflow-hidden">
-            <img src="assets/alexandra-after.jpg" alt="Александра — результат набора мышечной массы" class="w-full h-full object-cover">
+            <img src="assets/alexandra-after.jpg" width="600" height="739" loading="lazy" decoding="async" alt="Александра — результат набора мышечной массы" class="w-full h-full object-cover">
             <span class="absolute bottom-2 left-2 bg-amber text-ink text-[10px] font-bold uppercase tracking-widest px-2 py-1 rounded-full" data-i18n="res_after">После</span>
           </div>
         </div>
@@ -495,6 +515,56 @@
   </div>
 </section>
 
+<!-- ============ CERTIFICATES ============ -->
+<section id="certificates" class="py-20 md:py-28 border-t border-white/5">
+  <div class="max-w-7xl mx-auto px-5 md:px-8">
+    <div class="text-center mb-14 reveal">
+      <p class="text-amber text-xs md:text-sm font-bold uppercase tracking-[0.25em] mb-3" data-i18n="cert_kicker">Документы</p>
+      <h2 class="font-display text-4xl md:text-5xl" data-i18n="cert_title">МОИ СЕРТИФИКАТЫ</h2>
+      <p class="text-white/60 mt-4 max-w-2xl mx-auto" data-i18n="cert_sub">Официально подтверждённая квалификация тренера. Нажмите на сертификат, чтобы рассмотреть его в полном размере.</p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 gap-6 max-w-4xl mx-auto">
+      <figure class="reveal bg-panel border border-white/10 rounded-3xl overflow-hidden hover:border-amber/50 transition group">
+        <button type="button" class="cert-open block w-full bg-white/5" data-cert="assets/cert-ifbb.jpg" data-cert-caption="IFBB Certificate of Merit — Ben Weider, Монреаль">
+          <img src="assets/cert-ifbb.jpg" width="1000" height="1333" loading="lazy" decoding="async"
+               alt="Сертификат IFBB Certificate of Merit на имя Андрея Назарова, подписан Беном Вейдером"
+               class="w-full h-auto object-contain group-hover:scale-[1.02] transition duration-500">
+        </button>
+        <figcaption class="p-6">
+          <p class="font-bold text-lg mb-1" data-i18n="cert1_title">IFBB Certificate of Merit</p>
+          <p class="text-amber text-sm font-semibold mb-2" data-i18n="cert1_org">International Federation of Body-Builders</p>
+          <p class="text-white/60 text-sm leading-relaxed" data-i18n="cert1_desc">Именной сертификат за вклад в развитие бодибилдинга, выданный на имя Андрея Назарова и подписанный основателем IFBB Беном Вейдером.</p>
+        </figcaption>
+      </figure>
+
+      <figure class="reveal bg-panel border border-white/10 rounded-3xl overflow-hidden hover:border-amber/50 transition group">
+        <button type="button" class="cert-open block w-full bg-white/5" data-cert="assets/cert-ironman.jpg" data-cert-caption="Сертификат IRONMAN / Wellness Club Luxor, 2004">
+          <img src="assets/cert-ironman.jpg" width="1000" height="1383" loading="lazy" decoding="async"
+               alt="Сертификат о прохождении мастер-класса фитнеса и бодибилдинга по программе IRONMAN, Алматы 2004"
+               class="w-full h-auto object-contain group-hover:scale-[1.02] transition duration-500">
+        </button>
+        <figcaption class="p-6">
+          <p class="font-bold text-lg mb-1" data-i18n="cert2_title">Сертификат IRONMAN</p>
+          <p class="text-amber text-sm font-semibold mb-2" data-i18n="cert2_org">Wellness Club Luxor · Алматы, 2004</p>
+          <p class="text-white/60 text-sm leading-relaxed" data-i18n="cert2_desc">Мастер-класс фитнеса и кондиционного бодибилдинга: курс образовательных и практических занятий по направлению «Фитнес-тренинг» по программе группы компаний IRONMAN.</p>
+        </figcaption>
+      </figure>
+    </div>
+
+    <p class="text-white/40 text-xs text-center mt-6" data-i18n="cert_note">Оригиналы документов доступны для ознакомления на очной консультации</p>
+  </div>
+</section>
+
+<!-- Certificate lightbox -->
+<div id="certLightbox" class="fixed inset-0 z-[60] hidden items-center justify-center bg-ink/95 backdrop-blur-sm p-4 md:p-8">
+  <button type="button" id="certClose" aria-label="Закрыть" class="absolute top-4 right-4 md:top-6 md:right-6 w-11 h-11 rounded-full bg-white/10 border border-white/20 text-white text-2xl leading-none flex items-center justify-center hover:bg-white/20 transition">&times;</button>
+  <figure class="max-w-full max-h-full flex flex-col items-center gap-4">
+    <img id="certLightboxImg" src="" alt="" class="max-w-full max-h-[80vh] w-auto h-auto object-contain rounded-xl shadow-2xl">
+    <figcaption id="certLightboxCap" class="text-white/70 text-sm text-center"></figcaption>
+  </figure>
+</div>
+
 <!-- ============ CONTACT ============ -->
 <section id="contact" class="py-20 md:py-28 border-t border-white/5">
   <div class="max-w-7xl mx-auto px-5 md:px-8 grid lg:grid-cols-2 gap-14">
@@ -505,35 +575,35 @@
 
       <div class="space-y-5">
         <a href="tel:+77083503535" class="flex items-center gap-4 group">
-          <div class="w-12 h-12 rounded-full bg-panel border border-white/10 flex items-center justify-center group-hover:border-amber transition">📞</div>
+          <div class="w-16 h-16 shrink-0 text-3xl rounded-full bg-panel border border-white/10 flex items-center justify-center group-hover:border-amber transition">📞</div>
           <div>
             <p class="text-white/50 text-xs uppercase tracking-wide" data-i18n="ct_phone_label">Телефон</p>
             <p class="font-bold group-hover:text-amber transition">+7 708 350 3535</p>
           </div>
         </a>
         <a href="https://maps.google.com/?q=Тимирязева+42+Atakent+Mall+Алматы" target="_blank" rel="noopener" class="flex items-center gap-4 group">
-          <div class="w-12 h-12 rounded-full bg-panel border border-white/10 flex items-center justify-center group-hover:border-amber transition">📍</div>
+          <div class="w-16 h-16 shrink-0 text-3xl rounded-full bg-panel border border-white/10 flex items-center justify-center group-hover:border-amber transition">📍</div>
           <div>
             <p class="text-white/50 text-xs uppercase tracking-wide" data-i18n="ct_address_label">Место тренировок</p>
             <p class="font-bold group-hover:text-amber transition" data-i18n="ct_address_value">Banzai Fitness (Atakent), ул. Тимирязева 42, к3, ТРЦ Atakent Mall, Алматы 050057</p>
           </div>
         </a>
         <a href="mailto:andrei1nazarov@gmail.com" class="flex items-center gap-4 group">
-          <div class="w-12 h-12 rounded-full bg-panel border border-white/10 flex items-center justify-center group-hover:border-amber transition">✉️</div>
+          <div class="w-16 h-16 shrink-0 text-3xl rounded-full bg-panel border border-white/10 flex items-center justify-center group-hover:border-amber transition">✉️</div>
           <div>
             <p class="text-white/50 text-xs uppercase tracking-wide" data-i18n="ct_email_label">Email</p>
             <p class="font-bold group-hover:text-amber transition">andrei1nazarov@gmail.com</p>
           </div>
         </a>
         <a href="https://www.instagram.com/mstertrener?igsh=MTc0cjM3cm14NGphOA==&utm_source=ig_contact_invite" target="_blank" rel="noopener" class="flex items-center gap-4 group">
-          <div class="w-12 h-12 rounded-full bg-panel border border-white/10 flex items-center justify-center group-hover:border-amber transition">📷</div>
+          <div class="w-16 h-16 shrink-0 text-3xl rounded-full bg-panel border border-white/10 flex items-center justify-center group-hover:border-amber transition">📷</div>
           <div>
             <p class="text-white/50 text-xs uppercase tracking-wide" data-i18n="ct_insta_label">Instagram</p>
             <p class="font-bold group-hover:text-amber transition">@mstertrener</p>
           </div>
         </a>
         <div class="flex items-center gap-4">
-          <div class="w-12 h-12 rounded-full bg-panel border border-white/10 flex items-center justify-center">🌐</div>
+          <div class="w-16 h-16 shrink-0 text-3xl rounded-full bg-panel border border-white/10 flex items-center justify-center">🌐</div>
           <div>
             <p class="text-white/50 text-xs uppercase tracking-wide" data-i18n="ct_web_label">Сайт</p>
             <p class="font-bold">bodybuilder.kz</p>
@@ -626,8 +696,41 @@ document.getElementById('year').textContent = new Date().getFullYear();
 /* ===== Mobile menu ===== */
 const menuBtn = document.getElementById('menuBtn');
 const mobileMenu = document.getElementById('mobileMenu');
-menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
-document.querySelectorAll('.mobile-link').forEach(l => l.addEventListener('click', () => mobileMenu.classList.add('hidden')));
+menuBtn.addEventListener('click', () => {
+  const isOpen = !mobileMenu.classList.toggle('hidden');
+  menuBtn.setAttribute('aria-expanded', String(isOpen));
+});
+document.querySelectorAll('.mobile-link').forEach(l => l.addEventListener('click', () => {
+  mobileMenu.classList.add('hidden');
+  menuBtn.setAttribute('aria-expanded', 'false');
+}));
+
+/* ===== Certificate lightbox ===== */
+const certLightbox = document.getElementById('certLightbox');
+const certLightboxImg = document.getElementById('certLightboxImg');
+const certLightboxCap = document.getElementById('certLightboxCap');
+
+function closeCert() {
+  certLightbox.classList.add('hidden');
+  certLightbox.classList.remove('flex');
+  document.body.style.overflow = '';
+}
+
+document.querySelectorAll('.cert-open').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const img = btn.querySelector('img');
+    certLightboxImg.src = btn.dataset.cert;
+    certLightboxImg.alt = img ? img.alt : '';
+    certLightboxCap.textContent = btn.dataset.certCaption || '';
+    certLightbox.classList.remove('hidden');
+    certLightbox.classList.add('flex');
+    document.body.style.overflow = 'hidden';
+  });
+});
+
+document.getElementById('certClose').addEventListener('click', closeCert);
+certLightbox.addEventListener('click', e => { if (e.target === certLightbox) closeCert(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && !certLightbox.classList.contains('hidden')) closeCert(); });
 
 /* ===== FAQ Accordion ===== */
 document.querySelectorAll('.faq-trigger').forEach(btn => {
@@ -665,18 +768,30 @@ const io = new IntersectionObserver((entries) => {
 document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 
 /* ===== WEB3FORMS CONFIG ===== */
-/* Replace YOUR_ACCESS_KEY_HERE with your real Web3Forms access key from https://web3forms.com */
-const WEB3FORMS_ACCESS_KEY = "YOUR_ACCESS_KEY_HERE";
+/* Ключ доступа Web3Forms. Он публичный по своей природе — виден в исходном коде
+   страницы, как и предусмотрено сервисом. Заявки уходят на почту, привязанную
+   к ключу в личном кабинете https://web3forms.com */
+const WEB3FORMS_ACCESS_KEY = "9a59abf7-c4f8-4269-8916-7299dc7f8feb";
 const WEB3FORMS_ENDPOINT = "https://api.web3forms.com/submit";
 
 async function submitToWeb3Forms(data) {
-  const payload = { access_key: WEB3FORMS_ACCESS_KEY, ...data };
+  const payload = { access_key: WEB3FORMS_ACCESS_KEY, botcheck: "", ...data };
   const res = await fetch(WEB3FORMS_ENDPOINT, {
     method: "POST",
     headers: { "Content-Type": "application/json", Accept: "application/json" },
     body: JSON.stringify(payload)
   });
-  return res.json();
+
+  let json = null;
+  try { json = await res.json(); } catch (e) { /* не JSON — обработаем ниже */ }
+
+  /* fetch не бросает исключение на 4xx/5xx, а Web3Forms может ответить
+     {success:false} и со статусом 200. Без этой проверки посетитель увидит
+     «Заявка отправлена!», хотя заявка никуда не ушла. */
+  if (!res.ok || !json || json.success !== true) {
+    throw new Error((json && json.message) || ("Web3Forms HTTP " + res.status));
+  }
+  return json;
 }
 
 /* ===== QUIZ LOGIC ===== */
@@ -799,7 +914,7 @@ contactForm.addEventListener('submit', async (e) => {
 /* ===== I18N (RU default / EN toggle) ===== */
 const dict = {
   ru: {
-    nav_achievements: "Титулы", nav_experience: "Опыт", nav_quiz: "Тест", nav_services: "Программы", nav_contact: "Контакты", nav_cta: "Начать",
+    nav_achievements: "Титулы", nav_experience: "Опыт", nav_quiz: "Тест", nav_services: "Программы", nav_contact: "Контакты", nav_cta: "Начать", nav_certificates: "Сертификаты",
     logo_text: "ФитнессТренер",
     hero_badge: "Абсолютный чемпион Казахстана",
     hero_title: "ТВОЯ ЛУЧШАЯ ФОРМА НАЧИНАЕТСЯ ЗДЕСЬ",
@@ -847,6 +962,13 @@ const dict = {
     res1_name: "Ержан, 35 лет", res1_goal: "Цель: Похудение и трансформация тела", res1_result: "Результат: значительное снижение веса, рост выносливости и качественная трансформация телосложения по индивидуальной программе тренировок и питания.",
     res2_name: "Александра, 23 года", res2_goal: "Цель: Набор мышечной массы", res2_result: "Результат: укрепление мышечного корсета, рост силовых показателей и качественная трансформация фигуры за счёт силовых тренировок и сбалансированного питания.",
     res_note: "Фото и видео результатов предоставляются по запросу на консультации",
+    cert_kicker: "Документы", cert_title: "МОИ СЕРТИФИКАТЫ",
+    cert_sub: "Официально подтверждённая квалификация тренера. Нажмите на сертификат, чтобы рассмотреть его в полном размере.",
+    cert1_title: "IFBB Certificate of Merit", cert1_org: "International Federation of Body-Builders",
+    cert1_desc: "Именной сертификат за вклад в развитие бодибилдинга, выданный на имя Андрея Назарова и подписанный основателем IFBB Беном Вейдером.",
+    cert2_title: "Сертификат IRONMAN", cert2_org: "Wellness Club Luxor · Алматы, 2004",
+    cert2_desc: "Мастер-класс фитнеса и кондиционного бодибилдинга: курс образовательных и практических занятий по направлению «Фитнес-тренинг» по программе группы компаний IRONMAN.",
+    cert_note: "Оригиналы документов доступны для ознакомления на очной консультации",
     faq_kicker: "Вопросы и ответы", faq_title: "ЧАСТЫЕ ВОПРОСЫ",
     faq1_q: "Где проходят персональные тренировки с Андреем Назаровым в Алматы?",
     faq1_a: "Индивидуальные занятия по фитнесу и бодибилдингу проходят в фитнес-клубе Banzai Fitness (Atakent) по адресу: ул. Тимирязева 42, к3, ТРЦ Atakent Mall, Алматы 050057. Тренер полностью контролирует вашу технику выполнения упражнений и составляет пошаговый план.",
@@ -858,7 +980,7 @@ const dict = {
     footer_rights: "Все права защищены."
   },
   en: {
-    nav_achievements: "Achievements", nav_experience: "Experience", nav_quiz: "Quiz", nav_services: "Programs", nav_contact: "Contact", nav_cta: "Start",
+    nav_achievements: "Achievements", nav_experience: "Experience", nav_quiz: "Quiz", nav_services: "Programs", nav_contact: "Contact", nav_cta: "Start", nav_certificates: "Certificates",
     logo_text: "FitnessTrainer",
     hero_badge: "Absolute Champion of Kazakhstan",
     hero_title: "YOUR BEST SHAPE STARTS HERE",
@@ -906,6 +1028,13 @@ const dict = {
     res1_name: "Erzhan, 35", res1_goal: "Goal: Weight loss & body transformation", res1_result: "Result: significant weight loss, improved endurance, and a quality body transformation through an individual training and nutrition program.",
     res2_name: "Alexandra, 23", res2_goal: "Goal: Muscle gain", res2_result: "Result: stronger core muscles, improved strength performance, and a quality physique transformation through strength training and balanced nutrition.",
     res_note: "Photo and video results are available on request during a consultation",
+    cert_kicker: "Credentials", cert_title: "MY CERTIFICATES",
+    cert_sub: "Officially verified coaching qualifications. Tap a certificate to view it full size.",
+    cert1_title: "IFBB Certificate of Merit", cert1_org: "International Federation of Body-Builders",
+    cert1_desc: "A personal certificate of merit for advancing bodybuilding, issued to Andrey Nazarov and signed by IFBB founder Ben Weider.",
+    cert2_title: "IRONMAN Certificate", cert2_org: "Wellness Club Luxor · Almaty, 2004",
+    cert2_desc: "Master class in fitness and conditioning bodybuilding: a course of educational and practical training in Fitness Coaching under the IRONMAN group programme.",
+    cert_note: "Original documents are available for review at an in-person consultation",
     faq_kicker: "FAQ", faq_title: "FREQUENTLY ASKED QUESTIONS",
     faq1_q: "Where do personal training sessions with Andrey Nazarov take place in Almaty?",
     faq1_a: "Individual fitness and bodybuilding sessions take place at Banzai Fitness (Atakent): 42 Timiryazev St., bldg. 3, Atakent Mall, Almaty 050057. The coach fully supervises your exercise technique and builds a step-by-step plan.",
