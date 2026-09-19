@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Фитнес-тренер с американским сертификатом в Алматы. Дорого.</title>
+<title>Фитнес-тренер в Алматы — персональные тренировки | Андрей Назаров</title>
 
 <!-- Critical layout guard: applies at first paint, before the Tailwind CDN finishes.
      Prevents full-size images from widening the layout viewport, which made in-app
@@ -12,9 +12,20 @@
   html, body { max-width: 100%; overflow-x: hidden; }
   img, svg, video, canvas, iframe, table { max-width: 100%; }
   img { height: auto; }
+  /* Если CDN со стилями не загрузился — иконки не раздуваются на весь экран */
+  :where(svg) { width: 1.5rem; height: 1.5rem; }
+  :where(body) { color: #fff; }
+  :where(a) { color: #FFB300; }
+  /* Заголовки на телефонах: длинные слова («ПРОФЕССИОНАЛЬНЫЙ») не обрезаются */
+  @media (max-width: 767.98px) {
+    .h2-fluid { font-size: min(2.25rem, calc((100vw - 40px) / 11.5)); line-height: 1.1; }
+  }
+  @media (max-width: 639.98px) {
+    .h1-fluid { font-size: min(2.25rem, calc((100vw - 40px) / 8.6)); }
+  }
 </style>
-<meta name="description" content="Фитнес-тренер с американским сертификатом WEIDER в Алматы. Андрей Назаров — мастер спорта, трёхкратный абсолютный чемпион Казахстана по бодибилдингу, 20+ лет опыта. Индивидуальные программы похудения и набора мышечной массы. Дорого.">
-<meta name="keywords" content="фитнес тренер алматы, персональный тренер бодибилдинг казахстан, андрей назаров бодибилдинг, похудение алматы, подготовка к соревнованиям фитнес, bodybuilder kz">
+<meta name="description" content="Персональный фитнес-тренер в Алматы Андрей Назаров: индивидуальные тренировки по фитнесу, программы похудения и набора мышечной массы с планом питания. Трёхкратный абсолютный чемпион Казахстана, 20+ лет опыта. Banzai Fitness, Atakent.">
+<meta name="keywords" content="фитнес тренер алматы, персональный фитнес тренер, индивидуальные тренировки по фитнесу, тренер по похудению алматы, тренер по набору мышечной массы, персональный тренер алматы, андрей назаров">
 <meta name="author" content="Андрей Назаров">
 <meta name="robots" content="index, follow">
 <meta name="geo.placename" content="Алматы">
@@ -22,51 +33,72 @@
 <link rel="canonical" href="https://bodybuilder.kz/">
 
 <!-- Open Graph -->
-<meta property="og:title" content="Фитнес-тренер с американским сертификатом в Алматы. Дорого.">
-<meta property="og:description" content="Профессиональный фитнес-коуч, мастер спорта по тяжелой атлетике, абсолютный чемпион Казахстана. Индивидуальные программы похудения и набора мышечной массы в Алматы.">
+<meta property="og:title" content="Фитнес-тренер в Алматы — персональные тренировки | Андрей Назаров">
+<meta property="og:description" content="Индивидуальные тренировки по фитнесу в Алматы: похудение и набор мышечной массы с планом питания. Трёхкратный абсолютный чемпион Казахстана, 20+ лет опыта.">
 <meta property="og:url" content="https://bodybuilder.kz/">
 <meta property="og:image" content="https://bodybuilder.kz/assets/andrey.jpg">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="bodybuilder.kz">
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Фитнес-тренер с американским сертификатом в Алматы. Дорого.">
-<meta name="twitter:description" content="Абсолютный чемпион Казахстана. Персональные программы бодибилдинга и фитнеса в Алматы.">
+<meta name="twitter:title" content="Фитнес-тренер в Алматы — персональные тренировки | Андрей Назаров">
+<meta name="twitter:description" content="Персональный фитнес-тренер в Алматы: похудение и набор мышечной массы по индивидуальной программе.">
 <meta name="twitter:image" content="https://bodybuilder.kz/assets/andrey.jpg">
 
 <!-- JSON-LD Structured Data: FitnessTrainer (local business / E-E-A-T) -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "FitnessTrainer",
-  "name": "Андрей Назаров — фитнес-тренер, Алматы",
-  "image": "https://bodybuilder.kz/assets/andrey.jpg",
-  "description": "Услуги личного тренера Андрея Назарова в Алматы. Мастер спорта по тяжелой атлетике, абсолютный чемпион Казахстана. Программы похудения и набора массы.",
-  "telephone": "+7-708-350-3535",
-  "email": "andrei1nazarov@gmail.com",
-  "url": "https://bodybuilder.kz",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "ул. Тимирязева 42, к3, ТРЦ Atakent Mall",
-    "addressLocality": "Алматы",
-    "addressRegion": "Алматинская область",
-    "postalCode": "050057",
-    "addressCountry": "KZ"
-  },
-  "subOrganization": {
-    "@type": "SportsActivityLocation",
-    "name": "Banzai Fitness (Atakent)",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "ул. Тимирязева 42, к3, ТРЦ Atakent Mall",
-      "addressLocality": "Алматы",
-      "postalCode": "050057",
-      "addressCountry": "KZ"
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://bodybuilder.kz/#business",
+      "name": "Андрей Назаров — персональный фитнес-тренер, Алматы",
+      "description": "Индивидуальные тренировки по фитнесу и бодибилдингу в Алматы: программы похудения и набора мышечной массы с планом питания.",
+      "url": "https://bodybuilder.kz/",
+      "image": "https://bodybuilder.kz/assets/andrey.jpg",
+      "telephone": "+7-708-350-3535",
+      "email": "andrei1nazarov@gmail.com",
+      "priceRange": "$$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "ул. Тимирязева 42, к3, ТРЦ Atakent Mall (Banzai Fitness)",
+        "addressLocality": "Алматы",
+        "postalCode": "050057",
+        "addressCountry": "KZ"
+      },
+      "areaServed": { "@type": "City", "name": "Алматы" },
+      "founder": { "@id": "https://bodybuilder.kz/#andrey" },
+      "sameAs": ["https://www.instagram.com/mstertrener"],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Персональные тренировки",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Тренер по похудению", "url": "https://bodybuilder.kz/pokhudenie/" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Тренер по набору мышечной массы", "url": "https://bodybuilder.kz/nabor-massy/" } }
+        ]
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://bodybuilder.kz/#andrey",
+      "name": "Андрей Назаров",
+      "jobTitle": "Персональный фитнес-тренер",
+      "image": "https://bodybuilder.kz/assets/andrey.jpg",
+      "worksFor": { "@id": "https://bodybuilder.kz/#business" },
+      "award": ["Абсолютный чемпион Казахстана по бодибилдингу (1991–1993)", "Мастер спорта по тяжёлой атлетике"],
+      "sameAs": ["https://www.instagram.com/mstertrener"]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://bodybuilder.kz/#website",
+      "url": "https://bodybuilder.kz/",
+      "name": "bodybuilder.kz",
+      "inLanguage": "ru"
     }
-  },
-  "priceRange": "$$",
-  "sameAs": ["https://www.instagram.com/mstertrener"]
+  ]
 }
 </script>
 
@@ -76,7 +108,7 @@
 
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
-  tailwind.config = {
+  if (window.tailwind) tailwind.config = {
     theme: {
       extend: {
         colors: {
@@ -117,19 +149,12 @@
     -webkit-mask-image: linear-gradient(to bottom, black 78%, transparent 100%);
     mask-image: linear-gradient(to bottom, black 78%, transparent 100%);
   }
-  input[type=radio] { accent-color: #FFB300; }
-  .quiz-option:checked + label {
-    border-color: #FFB300;
-    background: rgba(255,179,0,0.08);
-    color: #FFB300;
-  }
   .nav-link { position: relative; }
   .nav-link::after {
     content:''; position:absolute; left:0; bottom:-4px; width:0; height:2px;
     background: linear-gradient(90deg,#FFB300,#FF6B00); transition: width .25s ease;
   }
   .nav-link:hover::after { width: 100%; }
-  .faq-panel.open { grid-template-rows: 1fr; }
 </style>
 
 <!-- Microsoft Clarity -->
@@ -156,18 +181,18 @@
       <a href="#hero" class="font-display text-base sm:text-2xl md:text-3xl tracking-wider truncate min-w-0" data-i18n="logo_text">
         ФитнесТренер
       </a>
-      <a href="tel:+77083503535" aria-label="Позвонить +7 708 350 3535" class="inline-flex items-center justify-center w-10 h-10 sm:w-11 sm:h-11 md:w-12 md:h-12 shrink-0 rounded-full bg-amber/15 border border-amber/40 text-amber hover:bg-gradient-amber hover:text-ink hover:border-transparent transition">
+      <a href="tel:+77083503535" aria-label="Позвонить +7 708 350 3535" class="inline-flex items-center justify-center w-9 h-9 min-[360px]:w-10 min-[360px]:h-10 sm:w-11 sm:h-11 md:w-12 md:h-12 shrink-0 rounded-full bg-amber/15 border border-amber/40 text-amber hover:bg-gradient-amber hover:text-ink hover:border-transparent transition">
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5 sm:w-6 sm:h-6 md:w-7 md:h-7">
           <path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.24.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2z"/>
         </svg>
       </a>
-      <a href="https://wa.me/77012282118" target="_blank" rel="noopener" aria-label="WhatsApp +7 701 228 2118" class="inline-flex items-center justify-center w-10 h-10 sm:w-11 sm:h-11 md:w-12 md:h-12 shrink-0 rounded-full bg-[#25D366]/15 border border-[#25D366]/40 text-[#25D366] hover:bg-[#25D366] hover:text-ink transition">
+      <a href="https://wa.me/77012282118" target="_blank" rel="noopener" aria-label="WhatsApp +7 701 228 2118" class="inline-flex items-center justify-center w-9 h-9 min-[360px]:w-10 min-[360px]:h-10 sm:w-11 sm:h-11 md:w-12 md:h-12 shrink-0 rounded-full bg-[#25D366]/15 border border-[#25D366]/40 text-[#25D366] hover:bg-[#25D366] hover:text-ink transition">
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5 sm:w-6 sm:h-6 md:w-7 md:h-7">
           <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
           <path d="M12.004 2c-5.514 0-9.997 4.483-9.997 9.997 0 1.763.462 3.484 1.34 5.001L2 22l5.13-1.335a9.958 9.958 0 0 0 4.874 1.243h.004c5.514 0 9.997-4.483 9.997-9.997C22.005 6.483 17.522 2 12.004 2zm0 18.191h-.003a8.19 8.19 0 0 1-4.17-1.142l-.299-.177-3.045.793.813-2.968-.195-.305a8.18 8.18 0 0 1-1.256-4.4c0-4.524 3.68-8.203 8.208-8.203 2.192 0 4.253.854 5.802 2.404a8.15 8.15 0 0 1 2.403 5.803c0 4.524-3.68 8.195-8.258 8.195z"/>
         </svg>
       </a>
-      <a href="https://www.instagram.com/mstertrener" target="_blank" rel="noopener" aria-label="Instagram Андрея Назарова @mstertrener" class="group/ig inline-flex items-center justify-center w-10 h-10 sm:w-11 sm:h-11 md:w-12 md:h-12 shrink-0 rounded-full bg-[#E1306C]/15 border border-[#E1306C]/40 text-[#E1306C] hover:text-white hover:border-transparent hover:bg-gradient-to-tr hover:from-[#F9CE34] hover:via-[#EE2A7B] hover:to-[#6228D7] transition">
+      <a href="https://www.instagram.com/mstertrener" target="_blank" rel="noopener" aria-label="Instagram Андрея Назарова @mstertrener" class="group/ig inline-flex items-center justify-center w-9 h-9 min-[360px]:w-10 min-[360px]:h-10 sm:w-11 sm:h-11 md:w-12 md:h-12 shrink-0 rounded-full bg-[#E1306C]/15 border border-[#E1306C]/40 text-[#E1306C] hover:text-white hover:border-transparent hover:bg-gradient-to-tr hover:from-[#F9CE34] hover:via-[#EE2A7B] hover:to-[#6228D7] transition">
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5 sm:w-6 sm:h-6 md:w-7 md:h-7">
           <path d="M12 2.163c3.204 0 3.584.012 4.85.07 1.17.053 1.805.249 2.227.415.56.217.96.477 1.38.896.42.42.68.82.896 1.38.166.422.362 1.057.415 2.227.058 1.266.07 1.646.07 4.85s-.012 3.584-.07 4.85c-.053 1.17-.249 1.805-.415 2.227a3.72 3.72 0 0 1-.896 1.38c-.42.42-.82.68-1.38.896-.422.166-1.057.362-2.227.415-1.266.058-1.646.07-4.85.07s-3.584-.012-4.85-.07c-1.17-.053-1.805-.249-2.227-.415a3.72 3.72 0 0 1-1.38-.896 3.72 3.72 0 0 1-.896-1.38c-.166-.422-.362-1.057-.415-2.227-.058-1.266-.07-1.646-.07-4.85s.012-3.584.07-4.85c.053-1.17.249-1.805.415-2.227.217-.56.477-.96.896-1.38.42-.42.82-.68 1.38-.896.422-.166 1.057-.362 2.227-.415 1.266-.058 1.646-.07 4.85-.07zM12 0C8.741 0 8.332.014 7.052.072 5.775.13 4.902.333 4.14.63a5.88 5.88 0 0 0-2.126 1.384A5.88 5.88 0 0 0 .63 4.14C.333 4.902.13 5.775.072 7.052.014 8.332 0 8.741 0 12s.014 3.668.072 4.948c.058 1.277.261 2.15.558 2.912a5.88 5.88 0 0 0 1.384 2.126 5.88 5.88 0 0 0 2.126 1.384c.762.297 1.635.5 2.912.558C8.332 23.986 8.741 24 12 24s3.668-.014 4.948-.072c1.277-.058 2.15-.261 2.912-.558a5.88 5.88 0 0 0 2.126-1.384 5.88 5.88 0 0 0 1.384-2.126c.297-.762.5-1.635.558-2.912C23.986 15.668 24 15.259 24 12s-.014-3.668-.072-4.948c-.058-1.277-.261-2.15-.558-2.912a5.88 5.88 0 0 0-1.384-2.126A5.88 5.88 0 0 0 19.86.63c-.762-.297-1.635-.5-2.912-.558C15.668.014 15.259 0 12 0z"/>
           <path d="M12 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8z"/>
@@ -179,7 +204,6 @@
     <nav class="hidden xl:flex items-center gap-6 shrink-0 mx-4 text-sm font-semibold uppercase tracking-wide">
       <a href="#achievements" class="nav-link" data-i18n="nav_achievements">Титулы</a>
       <a href="#timeline" class="nav-link" data-i18n="nav_experience">Опыт</a>
-      <a href="#quiz" class="nav-link" data-i18n="nav_quiz">Тест</a>
       <a href="#services" class="nav-link" data-i18n="nav_services">Программы</a>
       <a href="#certificates" class="nav-link" data-i18n="nav_certificates">Сертификаты</a>
       <a href="#contact" class="nav-link" data-i18n="nav_contact">Контакты</a>
@@ -189,7 +213,7 @@
       <button id="langToggle" class="hidden sm:inline-flex items-center gap-1 text-xs font-bold border border-white/20 rounded-full px-3 py-1.5 hover:border-amber hover:text-amber transition">
         <span id="langToggleLabel">EN</span>
       </button>
-      <a href="#quiz" class="hidden sm:inline-block bg-gradient-amber text-ink text-xs sm:text-sm font-extrabold rounded-full px-3 sm:px-4 md:px-5 py-2 md:py-2.5 shrink-0 whitespace-nowrap hover:opacity-90 transition" data-i18n="nav_cta">Начать</a>
+      <a href="#contact" class="hidden sm:inline-block bg-gradient-amber text-ink text-xs sm:text-sm font-extrabold rounded-full px-3 sm:px-4 md:px-5 py-2 md:py-2.5 shrink-0 whitespace-nowrap hover:opacity-90 transition" data-i18n="nav_cta">Начать</a>
     </div>
   </div>
 
@@ -197,7 +221,6 @@
   <div id="mobileMenu" class="xl:hidden hidden bg-panel border-t border-white/10 px-6 py-6 flex flex-col gap-5 text-sm font-semibold uppercase">
     <a href="#achievements" class="mobile-link" data-i18n="nav_achievements">Титулы</a>
     <a href="#timeline" class="mobile-link" data-i18n="nav_experience">Опыт</a>
-    <a href="#quiz" class="mobile-link" data-i18n="nav_quiz">Тест</a>
     <a href="#services" class="mobile-link" data-i18n="nav_services">Программы</a>
     <a href="#certificates" class="mobile-link" data-i18n="nav_certificates">Сертификаты</a>
     <a href="#contact" class="mobile-link" data-i18n="nav_contact">Контакты</a>
@@ -214,33 +237,27 @@
 
   <div class="max-w-7xl mx-auto px-5 md:px-8 grid lg:grid-cols-2 gap-10 lg:gap-4 items-center relative">
     <div class="order-2 lg:order-1 text-center lg:text-left">
-      <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl leading-[1.02] mb-6" data-i18n="hero_title">
-        ФИТНЕС-ТРЕНЕР С <span class="text-gradient">АМЕРИКАНСКИМ СЕРТИФИКАТОМ</span> В АЛМАТЫ. ДОРОГО.
+      <h1 class="font-display h1-fluid sm:text-5xl lg:text-6xl leading-[1.02] mb-9" data-i18n="hero_title">
+        ПЕРСОНАЛЬНЫЙ ФИТНЕС-ТРЕНЕР В <span class="text-gradient">АЛМАТЫ</span>
       </h1>
-      <p class="text-white/70 text-base md:text-lg max-w-xl mx-auto lg:mx-0 mb-9" data-i18n="hero_sub">
-        Мастер спорта по бодибилдингу, трёхкратный абсолютный чемпион Казахстана по бодибилдингу. Американский сертификат фитнес-тренера WEIDER. Российский сертификат фитнес-тренера (бодибилдинг) IRONMAN. Более 20 лет опыта работы тренером. Индивидуальные программы тренировок и питания для мужчин и женщин любого уровня подготовки.
-      </p>
       <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
-        <a href="#quiz" class="bg-gradient-amber text-ink font-extrabold rounded-full px-8 py-4 text-center hover:scale-[1.03] transition shadow-lg shadow-amber/20" data-i18n="hero_cta_primary">
-          Пройти тест и подобрать программу
-        </a>
         <a href="https://www.instagram.com/mstertrener?igsh=MTc0cjM3cm14NGphOA==&utm_source=ig_contact_invite" target="_blank" rel="noopener" class="border border-white/25 rounded-full px-8 py-4 text-center font-bold hover:border-amber hover:text-amber transition" data-i18n="hero_cta_secondary">
           Instagram @mstertrener
         </a>
       </div>
 
-      <div class="mt-12 grid grid-cols-3 gap-4 max-w-md mx-auto lg:mx-0">
+      <div class="mt-12 grid grid-cols-3 gap-2 sm:gap-4 max-w-md mx-auto lg:mx-0">
         <div>
           <p class="font-display text-3xl md:text-4xl text-amber">20+</p>
-          <p class="text-xs md:text-sm text-white/60" data-i18n="hero_stat1">лет опыта</p>
+          <p class="text-[11px] min-[360px]:text-xs md:text-sm text-white/60" data-i18n="hero_stat1">лет опыта</p>
         </div>
         <div>
           <p class="font-display text-3xl md:text-4xl text-amber">1991</p>
-          <p class="text-xs md:text-sm text-white/60" data-i18n="hero_stat2">первый титул чемпиона</p>
+          <p class="text-[11px] min-[360px]:text-xs md:text-sm text-white/60" data-i18n="hero_stat2">первый титул чемпиона</p>
         </div>
         <div>
           <p class="font-display text-3xl md:text-4xl text-amber">100%</p>
-          <p class="text-xs md:text-sm text-white/60" data-i18n="hero_stat3">индивидуальный подход</p>
+          <p class="text-[11px] min-[360px]:text-xs md:text-sm text-white/60" data-i18n="hero_stat3">индивидуальный подход</p>
         </div>
       </div>
     </div>
@@ -248,11 +265,10 @@
     <div class="order-1 lg:order-2 relative flex justify-center">
       <div class="absolute -inset-6 bg-gradient-to-tr from-amber/20 to-ember/10 rounded-[2.5rem] blur-2xl"></div>
       <div class="relative w-72 sm:w-96 lg:w-full max-w-md aspect-[2/3] rounded-[2rem] overflow-hidden border border-white/10 shadow-2xl">
-        <img src="assets/hero-bodybuilder.jpg" width="800" height="1422" fetchpriority="high" decoding="async" alt="Иллюстрация мощного бодибилдера в тренажёрном зале" class="w-full h-full object-cover hero-photo-mask" loading="eager">
+        <img src="assets/hero-bodybuilder.jpg" width="800" height="1422" fetchpriority="high" decoding="async" alt="Иллюстрация: бодибилдер в тренажёрном зале — персональные тренировки по фитнесу в Алматы" class="w-full h-full object-cover hero-photo-mask" loading="eager">
         <div class="absolute inset-0 bg-gradient-to-t from-ink via-transparent to-transparent"></div>
         <div class="absolute bottom-4 left-4 right-4 bg-ink/70 backdrop-blur-md border border-white/10 rounded-2xl px-4 py-3">
           <p class="font-display text-xl tracking-wide" data-i18n="logo_text">ФитнесТренер</p>
-          <p class="text-xs text-amber uppercase tracking-wide" data-i18n="hero_photo_caption">Мастер по бодибилдингу</p>
         </div>
       </div>
     </div>
@@ -263,8 +279,7 @@
 <section id="achievements" class="py-20 md:py-28 border-t border-white/5">
   <div class="max-w-7xl mx-auto px-5 md:px-8">
     <div class="text-center mb-14 reveal">
-      <p class="text-amber text-xs md:text-sm font-bold uppercase tracking-[0.25em] mb-3" data-i18n="ach_kicker">Достижения</p>
-      <h2 class="font-display text-4xl md:text-5xl" data-i18n="ach_title">ТИТУЛЫ И СЕРТИФИКАЦИИ</h2>
+      <h2 class="font-display h2-fluid md:text-5xl" data-i18n="ach_title">СПОРТИВНЫЕ ДОСТИЖЕНИЯ</h2>
     </div>
 
     <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
@@ -308,7 +323,7 @@
   <div class="max-w-4xl mx-auto px-5 md:px-8">
     <div class="text-center mb-16 reveal">
       <p class="text-amber text-xs md:text-sm font-bold uppercase tracking-[0.25em] mb-3" data-i18n="tl_kicker">Карьера</p>
-      <h2 class="font-display text-4xl md:text-5xl" data-i18n="tl_title">ПРОФЕССИОНАЛЬНЫЙ ПУТЬ</h2>
+      <h2 class="font-display h2-fluid md:text-5xl" data-i18n="tl_title">ПРОФЕССИОНАЛЬНЫЙ ПУТЬ</h2>
     </div>
 
     <div class="relative pl-8 md:pl-10">
@@ -359,96 +374,20 @@
   </div>
 </section>
 
-<!-- ============ QUIZ ============ -->
-<section id="quiz" class="py-20 md:py-28 border-t border-white/5">
-  <div class="max-w-3xl mx-auto px-5 md:px-8">
-    <div class="text-center mb-12 reveal">
-      <p class="text-amber text-xs md:text-sm font-bold uppercase tracking-[0.25em] mb-3" data-i18n="quiz_kicker">Простой тест</p>
-      <h2 class="font-display text-4xl md:text-5xl mb-4" data-i18n="quiz_title">ПОДБЕРЁМ ПРОГРАММУ ЗА 30 СЕКУНД</h2>
-      <p class="text-white/60" data-i18n="quiz_sub">Ответьте на 3 коротких вопроса и оставьте контакты — Андрей свяжется с вами лично</p>
-    </div>
-
-    <div class="reveal bg-panel border border-white/10 rounded-3xl p-6 md:p-10">
-      <!-- progress -->
-      <div class="flex items-center gap-2 mb-9" id="quizProgress">
-        <div class="flex-1 h-1.5 rounded-full bg-white/10 overflow-hidden step-bar" data-step="1"><div class="h-full w-full bg-gradient-amber"></div></div>
-        <div class="flex-1 h-1.5 rounded-full bg-white/10 overflow-hidden step-bar" data-step="2"><div class="h-full w-0 bg-gradient-amber transition-all duration-500"></div></div>
-        <div class="flex-1 h-1.5 rounded-full bg-white/10 overflow-hidden step-bar" data-step="3"><div class="h-full w-0 bg-gradient-amber transition-all duration-500"></div></div>
-        <div class="flex-1 h-1.5 rounded-full bg-white/10 overflow-hidden step-bar" data-step="4"><div class="h-full w-0 bg-gradient-amber transition-all duration-500"></div></div>
-      </div>
-
-      <form id="quizForm">
-        <!-- Step 1 -->
-        <div class="quiz-step" data-step="1">
-          <h3 class="font-bold text-xl md:text-2xl mb-6" data-i18n="q1_title">Какая ваша главная цель?</h3>
-          <div class="grid sm:grid-cols-2 gap-3">
-            <div><input type="radio" name="goal" id="goal1" value="Похудение и рельеф" class="quiz-option hidden peer"><label for="goal1" class="block cursor-pointer border-2 border-white/15 rounded-xl px-5 py-4 font-semibold hover:border-white/40 transition" data-i18n="q1_opt1">Похудение и рельеф</label></div>
-            <div><input type="radio" name="goal" id="goal2" value="Набор мышечной массы" class="quiz-option hidden peer"><label for="goal2" class="block cursor-pointer border-2 border-white/15 rounded-xl px-5 py-4 font-semibold hover:border-white/40 transition" data-i18n="q1_opt2">Набор мышечной массы</label></div>
-            <div><input type="radio" name="goal" id="goal3" value="Подготовка к соревнованиям" class="quiz-option hidden peer"><label for="goal3" class="block cursor-pointer border-2 border-white/15 rounded-xl px-5 py-4 font-semibold hover:border-white/40 transition" data-i18n="q1_opt3">Подготовка к соревнованиям</label></div>
-            <div><input type="radio" name="goal" id="goal4" value="Силовые показатели" class="quiz-option hidden peer"><label for="goal4" class="block cursor-pointer border-2 border-white/15 rounded-xl px-5 py-4 font-semibold hover:border-white/40 transition" data-i18n="q1_opt4">Силовые показатели</label></div>
-          </div>
-        </div>
-
-        <!-- Step 2 -->
-        <div class="quiz-step hidden" data-step="2">
-          <h3 class="font-bold text-xl md:text-2xl mb-6" data-i18n="q2_title">Ваш уровень физической подготовки?</h3>
-          <div class="grid gap-3">
-            <div><input type="radio" name="level" id="lvl1" value="Новичок (до 1 года)" class="quiz-option hidden peer"><label for="lvl1" class="block cursor-pointer border-2 border-white/15 rounded-xl px-5 py-4 font-semibold hover:border-white/40 transition" data-i18n="q2_opt1">Новичок (до 1 года)</label></div>
-            <div><input type="radio" name="level" id="lvl2" value="Опытный (1-3 года)" class="quiz-option hidden peer"><label for="lvl2" class="block cursor-pointer border-2 border-white/15 rounded-xl px-5 py-4 font-semibold hover:border-white/40 transition" data-i18n="q2_opt2">Опытный (1–3 года)</label></div>
-            <div><input type="radio" name="level" id="lvl3" value="Профессионал (3+ лет)" class="quiz-option hidden peer"><label for="lvl3" class="block cursor-pointer border-2 border-white/15 rounded-xl px-5 py-4 font-semibold hover:border-white/40 transition" data-i18n="q2_opt3">Профессионал (3+ лет)</label></div>
-          </div>
-        </div>
-
-        <!-- Step 3 -->
-        <div class="quiz-step hidden" data-step="3">
-          <h3 class="font-bold text-xl md:text-2xl mb-6" data-i18n="q3_title">Где планируете тренироваться?</h3>
-          <div class="grid sm:grid-cols-2 gap-3">
-            <div><input type="radio" name="place" id="place1" value="В тренажерном зале" class="quiz-option hidden peer"><label for="place1" class="block cursor-pointer border-2 border-white/15 rounded-xl px-5 py-4 font-semibold hover:border-white/40 transition" data-i18n="q3_opt1">В тренажёрном зале</label></div>
-            <div><input type="radio" name="place" id="place2" value="В домашних условиях" class="quiz-option hidden peer"><label for="place2" class="block cursor-pointer border-2 border-white/15 rounded-xl px-5 py-4 font-semibold hover:border-white/40 transition" data-i18n="q3_opt2">В домашних условиях</label></div>
-          </div>
-        </div>
-
-        <!-- Step 4 -->
-        <div class="quiz-step hidden" data-step="4">
-          <h3 class="font-bold text-xl md:text-2xl mb-6" data-i18n="q4_title">Осталось оставить контакты</h3>
-          <div class="grid gap-4">
-            <input type="text" name="quiz_name" required placeholder="Ваше имя" data-i18n-ph="q4_name_ph" class="w-full bg-panel2 border border-white/15 rounded-xl px-5 py-4 focus:outline-none focus:border-amber transition">
-            <input type="tel" name="quiz_phone" required placeholder="+7 (___) ___-__-__" data-i18n-ph="q4_phone_ph" class="w-full bg-panel2 border border-white/15 rounded-xl px-5 py-4 focus:outline-none focus:border-amber transition">
-          </div>
-        </div>
-
-        <div class="flex items-center justify-between mt-9">
-          <button type="button" id="quizBack" class="hidden text-white/60 font-semibold hover:text-white transition" data-i18n="quiz_back">← Назад</button>
-          <div class="ml-auto flex gap-3">
-            <button type="button" id="quizNext" class="bg-gradient-amber text-ink font-extrabold rounded-full px-8 py-3.5 hover:scale-[1.03] transition" data-i18n="quiz_next">Далее →</button>
-            <button type="submit" id="quizSubmit" class="hidden bg-gradient-amber text-ink font-extrabold rounded-full px-8 py-3.5 hover:scale-[1.03] transition" data-i18n="quiz_submit">Получить индивидуальный план</button>
-          </div>
-        </div>
-        <p id="quizMsg" class="mt-5 text-sm font-semibold hidden"></p>
-      </form>
-
-      <div id="quizSuccess" class="hidden text-center py-6">
-        <div class="text-5xl mb-4">✅</div>
-        <h3 class="font-bold text-2xl mb-2" data-i18n="quiz_success_title">Заявка отправлена!</h3>
-        <p class="text-white/60" data-i18n="quiz_success_sub">Андрей свяжется с вами в ближайшее время для составления индивидуального плана.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- ============ SERVICES ============ -->
 <section id="services" class="py-20 md:py-28 border-t border-white/5">
   <div class="max-w-7xl mx-auto px-5 md:px-8">
     <div class="text-center mb-14 reveal">
       <p class="text-amber text-xs md:text-sm font-bold uppercase tracking-[0.25em] mb-3" data-i18n="srv_kicker">Программы</p>
-      <h2 class="font-display text-4xl md:text-5xl" data-i18n="srv_title">УСЛУГИ И ПРОГРАММЫ</h2>
+      <h2 class="font-display h2-fluid md:text-5xl" data-i18n="srv_title">ИНДИВИДУАЛЬНЫЕ ТРЕНИРОВКИ ПО ФИТНЕСУ</h2>
     </div>
 
-    <div class="grid md:grid-cols-3 gap-6">
+    <div class="grid md:grid-cols-2 gap-6 max-w-5xl mx-auto">
       <div class="reveal bg-panel border border-white/10 rounded-3xl p-8 flex flex-col hover:border-amber/50 hover:-translate-y-1 transition">
         <div class="text-3xl mb-5">💪</div>
         <h3 class="font-bold text-2xl mb-3" data-i18n="srv1_title">Набор мышечной массы</h3>
-        <p class="text-white/60 mb-6 flex-1" data-i18n="srv1_desc">Персональная программа тренировок и питания для качественного набора мышечной массы: силовой тренинг, детальный план питания и контроль прогресса на каждом этапе.</p>
+        <p class="text-white/60 mb-6 flex-1" data-i18n="srv1_desc">Тренер по набору мышечной массы составит персональную программу: силовой тренинг, план питания с расчётом белка и калорий, контроль прогресса на каждом этапе.</p>
+        <a href="nabor-massy/" class="inline-block text-amber font-semibold text-sm mb-6 hover:underline" data-i18n="srv_more">Подробнее о программе →</a>
         <p class="text-amber font-bold mb-6 uppercase text-sm tracking-wide" data-i18n="srv_price">Индивидуально</p>
         <a href="#contact" class="text-center bg-white/5 border border-white/15 rounded-full py-3.5 font-bold hover:bg-gradient-amber hover:text-ink hover:border-transparent transition" data-i18n="srv_cta">Записаться</a>
       </div>
@@ -457,17 +396,10 @@
         <span class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-gradient-amber text-ink text-xs font-extrabold uppercase tracking-wide rounded-full px-4 py-1.5" data-i18n="srv2_badge">Популярно</span>
         <div class="text-3xl mb-5">🔥</div>
         <h3 class="font-bold text-2xl mb-3" data-i18n="srv2_title">Похудение / Сушка</h3>
-        <p class="text-white/60 mb-6 flex-1" data-i18n="srv2_desc">Индивидуальная программа жиросжигания с сохранением мышечной массы: тренировки, план питания и коррекция фигуры с еженедельным контролем результата.</p>
+        <p class="text-white/60 mb-6 flex-1" data-i18n="srv2_desc">Персональный тренер по похудению: жиросжигание с сохранением мышц, тренировки, план питания без голодовок и еженедельный контроль результата.</p>
+        <a href="pokhudenie/" class="inline-block text-amber font-semibold text-sm mb-6 hover:underline" data-i18n="srv_more">Подробнее о программе →</a>
         <p class="text-amber font-bold mb-6 uppercase text-sm tracking-wide" data-i18n="srv_price">Индивидуально</p>
         <a href="#contact" class="text-center bg-gradient-amber text-ink rounded-full py-3.5 font-extrabold hover:opacity-90 transition" data-i18n="srv_cta">Записаться</a>
-      </div>
-
-      <div class="reveal bg-panel border border-white/10 rounded-3xl p-8 flex flex-col hover:border-amber/50 hover:-translate-y-1 transition">
-        <div class="text-3xl mb-5">🏆</div>
-        <h3 class="font-bold text-2xl mb-3" data-i18n="srv3_title">Подготовка к соревнованиям</h3>
-        <p class="text-white/60 mb-6 flex-1" data-i18n="srv3_desc">Комплексная подготовка спортсменов к выступлениям: силовой тренинг, периодизация нагрузок, пик формы, сушка и сопровождение на сцене.</p>
-        <p class="text-amber font-bold mb-6 uppercase text-sm tracking-wide" data-i18n="srv_price">Индивидуально</p>
-        <a href="#contact" class="text-center bg-white/5 border border-white/15 rounded-full py-3.5 font-bold hover:bg-gradient-amber hover:text-ink hover:border-transparent transition" data-i18n="srv_cta">Записаться</a>
       </div>
     </div>
   </div>
@@ -478,7 +410,7 @@
   <div class="max-w-7xl mx-auto px-5 md:px-8">
     <div class="text-center mb-14 reveal">
       <p class="text-amber text-xs md:text-sm font-bold uppercase tracking-[0.25em] mb-3" data-i18n="res_kicker">Реальные истории</p>
-      <h2 class="font-display text-4xl md:text-5xl" data-i18n="res_title">РЕЗУЛЬТАТЫ КЛИЕНТОВ (ДО / ПОСЛЕ)</h2>
+      <h2 class="font-display h2-fluid md:text-5xl" data-i18n="res_title">РЕЗУЛЬТАТЫ КЛИЕНТОВ (ДО / ПОСЛЕ)</h2>
     </div>
 
     <div class="grid md:grid-cols-2 gap-6">
@@ -527,7 +459,7 @@
   <div class="max-w-7xl mx-auto px-5 md:px-8">
     <div class="text-center mb-14 reveal">
       <p class="text-amber text-xs md:text-sm font-bold uppercase tracking-[0.25em] mb-3" data-i18n="cert_kicker">Документы</p>
-      <h2 class="font-display text-4xl md:text-5xl" data-i18n="cert_title">МОИ СЕРТИФИКАТЫ</h2>
+      <h2 class="font-display h2-fluid md:text-5xl" data-i18n="cert_title">МОИ СЕРТИФИКАТЫ</h2>
       <p class="text-white/60 mt-4 max-w-2xl mx-auto" data-i18n="cert_sub">Официально подтверждённая квалификация тренера. Нажмите на сертификат, чтобы рассмотреть его в полном размере.</p>
     </div>
 
@@ -574,11 +506,10 @@
 
 <!-- ============ CONTACT ============ -->
 <section id="contact" class="py-20 md:py-28 border-t border-white/5">
-  <div class="max-w-7xl mx-auto px-5 md:px-8 grid lg:grid-cols-2 gap-14">
+  <div class="max-w-3xl mx-auto px-5 md:px-8">
     <div class="reveal">
       <p class="text-amber text-xs md:text-sm font-bold uppercase tracking-[0.25em] mb-3" data-i18n="ct_kicker">Связаться</p>
-      <h2 class="font-display text-4xl md:text-5xl mb-6" data-i18n="ct_title">НАЧНЁМ ТРЕНИРОВАТЬСЯ?</h2>
-      <p class="text-white/60 mb-10 max-w-md" data-i18n="ct_sub">Оставьте заявку, и Андрей свяжется с вами, чтобы обсудить цели и составить программу тренировок.</p>
+      <h2 class="font-display h2-fluid md:text-5xl mb-10" data-i18n="ct_title">НАЧНЁМ ТРЕНИРОВАТЬСЯ?</h2>
 
       <div class="space-y-5">
         <a href="tel:+77083503535" class="flex items-center gap-4 group">
@@ -618,65 +549,6 @@
         </div>
       </div>
     </div>
-
-    <div class="reveal bg-panel border border-white/10 rounded-3xl p-6 md:p-9">
-      <form id="contactForm" class="grid gap-4">
-        <input type="text" name="name" required placeholder="Ваше имя" data-i18n-ph="ct_form_name" class="w-full bg-panel2 border border-white/15 rounded-xl px-5 py-4 focus:outline-none focus:border-amber transition">
-        <input type="tel" name="phone" required placeholder="+7 (___) ___-__-__" data-i18n-ph="ct_form_phone" class="w-full bg-panel2 border border-white/15 rounded-xl px-5 py-4 focus:outline-none focus:border-amber transition">
-        <input type="email" name="email" placeholder="Email (необязательно)" data-i18n-ph="ct_form_email" class="w-full bg-panel2 border border-white/15 rounded-xl px-5 py-4 focus:outline-none focus:border-amber transition">
-        <textarea name="message" rows="4" placeholder="Сообщение" data-i18n-ph="ct_form_msg" class="w-full bg-panel2 border border-white/15 rounded-xl px-5 py-4 focus:outline-none focus:border-amber transition resize-none"></textarea>
-        <button type="submit" class="bg-gradient-amber text-ink font-extrabold rounded-full py-4 hover:scale-[1.02] transition" data-i18n="ct_form_submit">Отправить заявку</button>
-        <p id="contactMsg" class="text-sm font-semibold hidden"></p>
-      </form>
-    </div>
-  </div>
-</section>
-
-<!-- ============ FAQ ============ -->
-<section id="faq" class="py-20 md:py-28 border-t border-white/5">
-  <div class="max-w-3xl mx-auto px-5 md:px-8">
-    <div class="text-center mb-12 reveal">
-      <p class="text-amber text-xs md:text-sm font-bold uppercase tracking-[0.25em] mb-3" data-i18n="faq_kicker">Вопросы и ответы</p>
-      <h2 class="font-display text-4xl md:text-5xl" data-i18n="faq_title">ЧАСТЫЕ ВОПРОСЫ</h2>
-    </div>
-
-    <div class="reveal space-y-3" id="faqAccordion">
-      <div class="faq-item bg-panel border border-white/10 rounded-2xl overflow-hidden transition hover:border-amber/40">
-        <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 text-left px-6 py-5 font-bold">
-          <span data-i18n="faq1_q">Где проходят персональные тренировки с Андреем Назаровым в Алматы?</span>
-          <span class="faq-icon shrink-0 w-8 h-8 rounded-full border border-white/20 flex items-center justify-center text-amber transition-transform duration-300">+</span>
-        </button>
-        <div class="faq-panel grid grid-rows-[0fr] transition-all duration-300">
-          <div class="overflow-hidden">
-            <p class="px-6 pb-5 text-white/65 leading-relaxed" data-i18n="faq1_a">Индивидуальные занятия по фитнесу и бодибилдингу проходят в фитнес-клубе Banzai Fitness (Atakent) по адресу: ул. Тимирязева 42, к3, ТРЦ Atakent Mall, Алматы 050057. Тренер полностью контролирует вашу технику выполнения упражнений и составляет пошаговый план.</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="faq-item bg-panel border border-white/10 rounded-2xl overflow-hidden transition hover:border-amber/40">
-        <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 text-left px-6 py-5 font-bold">
-          <span data-i18n="faq2_q">Подходит ли программа тренировок для абсолютных новичков?</span>
-          <span class="faq-icon shrink-0 w-8 h-8 rounded-full border border-white/20 flex items-center justify-center text-amber transition-transform duration-300">+</span>
-        </button>
-        <div class="faq-panel grid grid-rows-[0fr] transition-all duration-300">
-          <div class="overflow-hidden">
-            <p class="px-6 pb-5 text-white/65 leading-relaxed" data-i18n="faq2_a">Да, у Андрея богатый опыт работы как с профессиональными атлетами, так и с новичками в мужском и женском фитнесе. Программа подбирается индивидуально под ваш уровень подготовки и состояние здоровья.</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="faq-item bg-panel border border-white/10 rounded-2xl overflow-hidden transition hover:border-amber/40">
-        <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 text-left px-6 py-5 font-bold">
-          <span data-i18n="faq3_q">Входят ли рекомендации по правильному питанию в стоимость услуг?</span>
-          <span class="faq-icon shrink-0 w-8 h-8 rounded-full border border-white/20 flex items-center justify-center text-amber transition-transform duration-300">+</span>
-        </button>
-        <div class="faq-panel grid grid-rows-[0fr] transition-all duration-300">
-          <div class="overflow-hidden">
-            <p class="px-6 pb-5 text-white/65 leading-relaxed" data-i18n="faq3_a">Каждая программа включает в себя детальную коррекцию рациона, расчёт калорийности и баланса БЖУ (белков, жиров, углеводов) для гарантированного набора мышечной массы или эффективного похудения/сушки.</p>
-          </div>
-        </div>
-      </div>
-    </div>
   </div>
 </section>
 
@@ -684,12 +556,17 @@
 <footer class="border-t border-white/10 py-12">
   <div class="max-w-7xl mx-auto px-5 md:px-8">
     <div class="flex flex-col md:flex-row justify-center items-center gap-6 mb-8">
-      <div class="flex items-center gap-6 text-sm font-semibold">
+      <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-3 text-sm font-semibold">
         <a href="tel:+77083503535" class="hover:text-amber transition">+7 708 350 3535</a>
         <a href="mailto:andrei1nazarov@gmail.com" class="hover:text-amber transition">andrei1nazarov@gmail.com</a>
         <a href="https://www.instagram.com/mstertrener?igsh=MTc0cjM3cm14NGphOA==&utm_source=ig_contact_invite" target="_blank" rel="noopener" class="hover:text-amber transition">Instagram @mstertrener</a>
       </div>
     </div>
+    <nav class="flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm text-white/60 mb-8" aria-label="Услуги">
+      <span data-i18n="ft_srv_label">Услуги:</span>
+      <a href="pokhudenie/" class="hover:text-amber transition" data-i18n="ft_link1">Тренер по похудению</a>
+      <a href="nabor-massy/" class="hover:text-amber transition" data-i18n="ft_link2">Тренер по набору мышечной массы</a>
+    </nav>
     <div class="border-t border-white/10 pt-6 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-white/40">
       <p data-i18n="footer_disclaimer">Перед началом тренировок рекомендуется проконсультироваться с врачом. Результаты индивидуальны и зависят от особенностей организма и соблюдения программы.</p>
       <p><span id="year"></span> © Андрей Назаров. <span data-i18n="footer_rights">Все права защищены.</span></p>
@@ -739,198 +616,22 @@ document.getElementById('certClose').addEventListener('click', closeCert);
 certLightbox.addEventListener('click', e => { if (e.target === certLightbox) closeCert(); });
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && !certLightbox.classList.contains('hidden')) closeCert(); });
 
-/* ===== FAQ Accordion ===== */
-document.querySelectorAll('.faq-trigger').forEach(btn => {
-  btn.setAttribute('aria-expanded', 'false');
-  btn.addEventListener('click', () => {
-    const item = btn.closest('.faq-item');
-    const panel = item.querySelector('.faq-panel');
-    const icon = btn.querySelector('.faq-icon');
-    const isOpen = panel.classList.contains('open');
-
-    document.querySelectorAll('.faq-panel.open').forEach(p => {
-      if (p !== panel) {
-        p.classList.remove('open');
-        p.closest('.faq-item').classList.remove('border-amber/60');
-        const t = p.closest('.faq-item').querySelector('.faq-trigger');
-        t.setAttribute('aria-expanded', 'false');
-        t.querySelector('.faq-icon').style.transform = 'rotate(0deg)';
-        t.querySelector('.faq-icon').classList.remove('text-ink', 'bg-gradient-amber');
-      }
-    });
-
-    panel.classList.toggle('open', !isOpen);
-    btn.setAttribute('aria-expanded', String(!isOpen));
-    icon.style.transform = isOpen ? 'rotate(0deg)' : 'rotate(135deg)';
-    icon.classList.toggle('bg-gradient-amber', !isOpen);
-    icon.classList.toggle('text-ink', !isOpen);
-    item.classList.toggle('border-amber/60', !isOpen);
-  });
-});
-
 /* ===== Reveal on scroll ===== */
 const io = new IntersectionObserver((entries) => {
   entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in-view'); io.unobserve(e.target); } });
 }, { threshold: 0.15 });
 document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 
-/* ===== WEB3FORMS CONFIG ===== */
-/* Ключ доступа Web3Forms. Он публичный по своей природе — виден в исходном коде
-   страницы, как и предусмотрено сервисом. Заявки уходят на почту, привязанную
-   к ключу в личном кабинете https://web3forms.com */
-const WEB3FORMS_ACCESS_KEY = "9a59abf7-c4f8-4269-8916-7299dc7f8feb";
-const WEB3FORMS_ENDPOINT = "https://api.web3forms.com/submit";
-
-async function submitToWeb3Forms(data) {
-  const payload = { access_key: WEB3FORMS_ACCESS_KEY, botcheck: "", ...data };
-  const res = await fetch(WEB3FORMS_ENDPOINT, {
-    method: "POST",
-    headers: { "Content-Type": "application/json", Accept: "application/json" },
-    body: JSON.stringify(payload)
-  });
-
-  let json = null;
-  try { json = await res.json(); } catch (e) { /* не JSON — обработаем ниже */ }
-
-  /* fetch не бросает исключение на 4xx/5xx, а Web3Forms может ответить
-     {success:false} и со статусом 200. Без этой проверки посетитель увидит
-     «Заявка отправлена!», хотя заявка никуда не ушла. */
-  if (!res.ok || !json || json.success !== true) {
-    throw new Error((json && json.message) || ("Web3Forms HTTP " + res.status));
-  }
-  return json;
-}
-
-/* ===== QUIZ LOGIC ===== */
-const quizForm = document.getElementById('quizForm');
-const steps = Array.from(document.querySelectorAll('.quiz-step'));
-const bars = Array.from(document.querySelectorAll('.step-bar'));
-const nextBtn = document.getElementById('quizNext');
-const backBtn = document.getElementById('quizBack');
-const submitBtn = document.getElementById('quizSubmit');
-const quizMsg = document.getElementById('quizMsg');
-let currentStep = 1;
-
-function renderStep() {
-  steps.forEach(s => s.classList.toggle('hidden', Number(s.dataset.step) !== currentStep));
-  bars.forEach(b => {
-    const fill = b.querySelector('div');
-    fill.classList.toggle('w-full', Number(b.dataset.step) <= currentStep);
-    fill.classList.toggle('w-0', Number(b.dataset.step) > currentStep);
-  });
-  backBtn.classList.toggle('hidden', currentStep === 1);
-  nextBtn.classList.toggle('hidden', currentStep === 4);
-  submitBtn.classList.toggle('hidden', currentStep !== 4);
-}
-
-function currentStepValid() {
-  if (currentStep === 1) return !!quizForm.elements['goal'].value;
-  if (currentStep === 2) return !!quizForm.elements['level'].value;
-  if (currentStep === 3) return !!quizForm.elements['place'].value;
-  return true;
-}
-
-nextBtn.addEventListener('click', () => {
-  if (!currentStepValid()) {
-    quizMsg.textContent = t('quiz_err_select');
-    quizMsg.className = 'mt-5 text-sm font-semibold text-red-400';
-    return;
-  }
-  quizMsg.classList.add('hidden');
-  currentStep = Math.min(4, currentStep + 1);
-  renderStep();
-});
-
-backBtn.addEventListener('click', () => {
-  currentStep = Math.max(1, currentStep - 1);
-  renderStep();
-});
-
-quizForm.addEventListener('submit', async (e) => {
-  e.preventDefault();
-  const fd = new FormData(quizForm);
-  const goal = fd.get('goal') || '';
-  const level = fd.get('level') || '';
-  const place = fd.get('place') || '';
-  const name = fd.get('quiz_name') || '';
-  const phone = fd.get('quiz_phone') || '';
-
-  if (!name || !phone) {
-    quizMsg.textContent = t('quiz_err_contacts');
-    quizMsg.className = 'mt-5 text-sm font-semibold text-red-400';
-    return;
-  }
-
-  submitBtn.disabled = true;
-  submitBtn.textContent = t('quiz_sending');
-
-  try {
-    await submitToWeb3Forms({
-      subject: "Новая заявка с квиза — bodybuilder.kz",
-      from_name: "bodybuilder.kz — Квиз",
-      "Имя": name,
-      "Телефон": phone,
-      "Цель": goal,
-      "Уровень подготовки": level,
-      "Место тренировок": place
-    });
-    quizForm.classList.add('hidden');
-    document.getElementById('quizProgress').classList.add('hidden');
-    document.getElementById('quizSuccess').classList.remove('hidden');
-  } catch (err) {
-    quizMsg.textContent = t('quiz_err_send');
-    quizMsg.className = 'mt-5 text-sm font-semibold text-red-400';
-    submitBtn.disabled = false;
-    submitBtn.textContent = t('quiz_submit');
-  }
-});
-
-renderStep();
-
-/* ===== CONTACT FORM ===== */
-const contactForm = document.getElementById('contactForm');
-const contactMsg = document.getElementById('contactMsg');
-contactForm.addEventListener('submit', async (e) => {
-  e.preventDefault();
-  const fd = new FormData(contactForm);
-  const submitBtnC = contactForm.querySelector('button[type=submit]');
-  submitBtnC.disabled = true;
-  const originalText = submitBtnC.textContent;
-  submitBtnC.textContent = t('quiz_sending');
-  try {
-    await submitToWeb3Forms({
-      subject: "Новое сообщение с сайта — bodybuilder.kz",
-      from_name: "bodybuilder.kz — Форма обратной связи",
-      "Имя": fd.get('name'),
-      "Телефон": fd.get('phone'),
-      "Email": fd.get('email'),
-      "Сообщение": fd.get('message')
-    });
-    contactMsg.textContent = t('ct_success');
-    contactMsg.className = 'text-sm font-semibold text-amber';
-    contactForm.reset();
-  } catch (err) {
-    contactMsg.textContent = t('quiz_err_send');
-    contactMsg.className = 'text-sm font-semibold text-red-400';
-  } finally {
-    submitBtnC.disabled = false;
-    submitBtnC.textContent = originalText;
-  }
-});
-
 /* ===== I18N (RU default / EN toggle) ===== */
 const dict = {
   ru: {
-    nav_achievements: "Титулы", nav_experience: "Опыт", nav_quiz: "Тест", nav_services: "Программы", nav_contact: "Контакты", nav_cta: "Начать", nav_certificates: "Сертификаты",
+    nav_achievements: "Титулы", nav_experience: "Опыт", nav_services: "Программы", nav_contact: "Контакты", nav_cta: "Начать", nav_certificates: "Сертификаты",
     logo_text: "ФитнесТренер",
     hero_badge: "Абсолютный чемпион Казахстана",
-    hero_title: "ФИТНЕС-ТРЕНЕР С <span class='text-gradient'>АМЕРИКАНСКИМ СЕРТИФИКАТОМ</span> В АЛМАТЫ. ДОРОГО.",
-    hero_sub: "Мастер спорта по бодибилдингу, трёхкратный абсолютный чемпион Казахстана по бодибилдингу. Американский сертификат фитнес-тренера WEIDER. Российский сертификат фитнес-тренера (бодибилдинг) IRONMAN. Более 20 лет опыта работы тренером. Индивидуальные программы тренировок и питания для мужчин и женщин любого уровня подготовки.",
-    hero_cta_primary: "Пройти тест и подобрать программу",
+    hero_title: "ПЕРСОНАЛЬНЫЙ ФИТНЕС-ТРЕНЕР В <span class='text-gradient'>АЛМАТЫ</span>",
     hero_cta_secondary: "Instagram @mstertrener",
     hero_stat1: "лет опыта", hero_stat2: "первый титул чемпиона", hero_stat3: "индивидуальный подход",
-    hero_photo_caption: "Мастер по бодибилдингу",
-    ach_kicker: "Достижения", ach_title: "ТИТУЛЫ И СЕРТИФИКАЦИИ",
+    ach_title: "СПОРТИВНЫЕ ДОСТИЖЕНИЯ",
     ach1_title: "Абсолютный чемпион Казахстана", ach1_sub: "1991–1993 гг.",
     ach2_title: "Многократный чемпион", ach2_sub: "Кубок Казахстана и г. Алматы",
     ach3_title: "Сертификат WEIDER", ach3_sub: "Тренер по бодибилдингу",
@@ -945,26 +646,13 @@ const dict = {
     tl3_years: "2011 — 2012", tl3_role: "Фитнес-директор", tl3_place: "Фитнес-клуб Classis",
     tl4_years: "2008 — 2011", tl4_role: "Фитнес-директор", tl4_place: "Wellness Club Luxor",
     tl5_years: "2004 — 2009", tl5_role: "Персональный тренер", tl5_place: "Wellness Club Luxor",
-    quiz_kicker: "Простой тест", quiz_title: "ПОДБЕРЁМ ПРОГРАММУ ЗА 30 СЕКУНД",
-    quiz_sub: "Ответьте на 3 коротких вопроса и оставьте контакты — Андрей свяжется с вами лично",
-    q1_title: "Какая ваша главная цель?", q1_opt1: "Похудение и рельеф", q1_opt2: "Набор мышечной массы", q1_opt3: "Подготовка к соревнованиям", q1_opt4: "Силовые показатели",
-    q2_title: "Ваш уровень физической подготовки?", q2_opt1: "Новичок (до 1 года)", q2_opt2: "Опытный (1–3 года)", q2_opt3: "Профессионал (3+ лет)",
-    q3_title: "Где планируете тренироваться?", q3_opt1: "В тренажёрном зале", q3_opt2: "В домашних условиях",
-    q4_title: "Осталось оставить контакты", q4_name_ph: "Ваше имя", q4_phone_ph: "+7 (___) ___-__-__",
-    quiz_back: "← Назад", quiz_next: "Далее →", quiz_submit: "Получить индивидуальный план", quiz_sending: "Отправка...",
-    quiz_err_select: "Пожалуйста, выберите вариант", quiz_err_contacts: "Заполните имя и телефон", quiz_err_send: "Ошибка отправки. Попробуйте ещё раз.",
-    quiz_success_title: "Заявка отправлена!", quiz_success_sub: "Андрей свяжется с вами в ближайшее время для составления индивидуального плана.",
-    srv_kicker: "Программы", srv_title: "УСЛУГИ И ПРОГРАММЫ",
-    srv1_title: "Набор мышечной массы", srv1_desc: "Персональная программа тренировок и питания для качественного набора мышечной массы: силовой тренинг, детальный план питания и контроль прогресса на каждом этапе.",
-    srv2_badge: "Популярно", srv2_title: "Похудение / Сушка", srv2_desc: "Индивидуальная программа жиросжигания с сохранением мышечной массы: тренировки, план питания и коррекция фигуры с еженедельным контролем результата.",
-    srv3_title: "Подготовка к соревнованиям", srv3_desc: "Комплексная подготовка спортсменов к выступлениям: силовой тренинг, периодизация нагрузок, пик формы, сушка и сопровождение на сцене.",
+    srv_kicker: "Программы", srv_title: "ИНДИВИДУАЛЬНЫЕ ТРЕНИРОВКИ ПО ФИТНЕСУ",
+    srv1_title: "Набор мышечной массы", srv1_desc: "Тренер по набору мышечной массы составит персональную программу: силовой тренинг, план питания с расчётом белка и калорий, контроль прогресса на каждом этапе.",
+    srv2_badge: "Популярно", srv2_title: "Похудение / Сушка", srv2_desc: "Персональный тренер по похудению: жиросжигание с сохранением мышц, тренировки, план питания без голодовок и еженедельный контроль результата.",
     srv_price: "Индивидуально", srv_cta: "Записаться",
     ct_kicker: "Связаться", ct_title: "НАЧНЁМ ТРЕНИРОВАТЬСЯ?",
-    ct_sub: "Оставьте заявку, и Андрей свяжется с вами, чтобы обсудить цели и составить программу тренировок.",
     ct_phone_label: "Телефон", ct_email_label: "Email", ct_insta_label: "Instagram", ct_web_label: "Сайт",
     ct_address_label: "Место тренировок", ct_address_value: "Banzai Fitness (Atakent), ул. Тимирязева 42, к3, ТРЦ Atakent Mall, Алматы 050057",
-    ct_form_name: "Ваше имя", ct_form_phone: "+7 (___) ___-__-__", ct_form_email: "Email (необязательно)", ct_form_msg: "Сообщение",
-    ct_form_submit: "Отправить заявку", ct_success: "Спасибо! Заявка отправлена.",
     res_kicker: "Реальные истории", res_title: "РЕЗУЛЬТАТЫ КЛИЕНТОВ (ДО / ПОСЛЕ)",
     res_before: "До", res_after: "После",
     res1_name: "Ержан, 35 лет", res1_goal: "Цель: Похудение и трансформация тела", res1_result: "Результат: значительное снижение веса, рост выносливости и качественная трансформация телосложения по индивидуальной программе тренировок и питания.",
@@ -977,27 +665,21 @@ const dict = {
     cert2_title: "Сертификат IRONMAN", cert2_org: "Wellness Club Luxor · Алматы, 2004",
     cert2_desc: "Мастер-класс фитнеса и кондиционного бодибилдинга: курс образовательных и практических занятий по направлению «Фитнес-тренинг» по программе группы компаний IRONMAN.",
     cert_note: "Оригиналы документов доступны для ознакомления на очной консультации",
-    faq_kicker: "Вопросы и ответы", faq_title: "ЧАСТЫЕ ВОПРОСЫ",
-    faq1_q: "Где проходят персональные тренировки с Андреем Назаровым в Алматы?",
-    faq1_a: "Индивидуальные занятия по фитнесу и бодибилдингу проходят в фитнес-клубе Banzai Fitness (Atakent) по адресу: ул. Тимирязева 42, к3, ТРЦ Atakent Mall, Алматы 050057. Тренер полностью контролирует вашу технику выполнения упражнений и составляет пошаговый план.",
-    faq2_q: "Подходит ли программа тренировок для абсолютных новичков?",
-    faq2_a: "Да, у Андрея богатый опыт работы как с профессиональными атлетами, так и с новичками в мужском и женском фитнесе. Программа подбирается индивидуально под ваш уровень подготовки и состояние здоровья.",
-    faq3_q: "Входят ли рекомендации по правильному питанию в стоимость услуг?",
-    faq3_a: "Каждая программа включает в себя детальную коррекцию рациона, расчёт калорийности и баланса БЖУ (белков, жиров, углеводов) для гарантированного набора мышечной массы или эффективного похудения/сушки.",
+    srv_more: "Подробнее о программе →",
+    ft_srv_label: "Услуги:",
+    ft_link1: "Тренер по похудению",
+    ft_link2: "Тренер по набору мышечной массы",
     footer_disclaimer: "Перед началом тренировок рекомендуется проконсультироваться с врачом. Результаты индивидуальны и зависят от особенностей организма и соблюдения программы.",
     footer_rights: "Все права защищены."
   },
   en: {
-    nav_achievements: "Achievements", nav_experience: "Experience", nav_quiz: "Quiz", nav_services: "Programs", nav_contact: "Contact", nav_cta: "Start", nav_certificates: "Certificates",
+    nav_achievements: "Achievements", nav_experience: "Experience", nav_services: "Programs", nav_contact: "Contact", nav_cta: "Start", nav_certificates: "Certificates",
     logo_text: "FitnessTrainer",
     hero_badge: "Absolute Champion of Kazakhstan",
-    hero_title: "FITNESS TRAINER WITH AN <span class='text-gradient'>AMERICAN CERTIFICATION</span> IN ALMATY. PREMIUM.",
-    hero_sub: "Master of Sports in bodybuilding, three-time Absolute Champion of Kazakhstan in bodybuilding. American WEIDER fitness trainer certificate. Russian IRONMAN (bodybuilding) fitness trainer certificate. Over 20 years of experience as a coach. Individual training and nutrition programs for men and women of any fitness level.",
-    hero_cta_primary: "Take the quiz to get your program",
+    hero_title: "PERSONAL FITNESS TRAINER IN <span class='text-gradient'>ALMATY</span>",
     hero_cta_secondary: "Instagram @mstertrener",
     hero_stat1: "years of experience", hero_stat2: "first champion title", hero_stat3: "individual approach",
-    hero_photo_caption: "Bodybuilding Master",
-    ach_kicker: "Achievements", ach_title: "TITLES & CERTIFICATIONS",
+    ach_title: "SPORTS ACHIEVEMENTS",
     ach1_title: "Absolute Champion of Kazakhstan", ach1_sub: "1991–1993",
     ach2_title: "Multiple-time Champion", ach2_sub: "Kazakhstan Cup and Almaty",
     ach3_title: "WEIDER Certificate", ach3_sub: "Bodybuilding Coach",
@@ -1012,26 +694,13 @@ const dict = {
     tl3_years: "2011 — 2012", tl3_role: "Fitness Director", tl3_place: "Classis Fitness Club",
     tl4_years: "2008 — 2011", tl4_role: "Fitness Director", tl4_place: "Wellness Club Luxor",
     tl5_years: "2004 — 2009", tl5_role: "Personal Trainer", tl5_place: "Wellness Club Luxor",
-    quiz_kicker: "Quick Quiz", quiz_title: "GET YOUR PROGRAM IN 30 SECONDS",
-    quiz_sub: "Answer 3 short questions and leave your contacts — Andrey will reach out personally",
-    q1_title: "What's your main goal?", q1_opt1: "Weight loss & toning", q1_opt2: "Muscle gain", q1_opt3: "Competition prep", q1_opt4: "Strength performance",
-    q2_title: "Your fitness level?", q2_opt1: "Beginner (under 1 year)", q2_opt2: "Intermediate (1–3 years)", q2_opt3: "Advanced (3+ years)",
-    q3_title: "Where will you train?", q3_opt1: "At the gym", q3_opt2: "At home",
-    q4_title: "Just leave your contacts", q4_name_ph: "Your name", q4_phone_ph: "+7 (___) ___-__-__",
-    quiz_back: "← Back", quiz_next: "Next →", quiz_submit: "Get my personal plan", quiz_sending: "Sending...",
-    quiz_err_select: "Please select an option", quiz_err_contacts: "Please enter your name and phone", quiz_err_send: "Failed to send. Please try again.",
-    quiz_success_title: "Request sent!", quiz_success_sub: "Andrey will contact you shortly to build your personal plan.",
-    srv_kicker: "Programs", srv_title: "SERVICES & PROGRAMS",
-    srv1_title: "Muscle Gain", srv1_desc: "Personal training and nutrition program for quality muscle gain: strength training, a detailed nutrition plan, and progress tracking at every stage.",
-    srv2_badge: "Popular", srv2_title: "Weight Loss / Cutting", srv2_desc: "Individual fat-loss program that preserves muscle mass: training, a nutrition plan, and body composition correction with weekly progress tracking.",
-    srv3_title: "Competition Prep", srv3_desc: "Complete athlete preparation for competitions: strength training, load periodization, peak conditioning, cutting, and on-stage support.",
+    srv_kicker: "Programs", srv_title: "ONE-ON-ONE FITNESS TRAINING",
+    srv1_title: "Muscle Gain", srv1_desc: "A muscle-gain coach builds your personal program: strength training, a nutrition plan with protein and calorie targets, and progress tracking at every stage.",
+    srv2_badge: "Popular", srv2_title: "Weight Loss / Cutting", srv2_desc: "A personal weight-loss coach: fat loss that preserves muscle, training, a nutrition plan without starvation, and weekly progress checks.",
     srv_price: "Individual pricing", srv_cta: "Book now",
     ct_kicker: "Get in Touch", ct_title: "READY TO START TRAINING?",
-    ct_sub: "Leave a request and Andrey will contact you to discuss your goals and build a training program.",
     ct_phone_label: "Phone", ct_email_label: "Email", ct_insta_label: "Instagram", ct_web_label: "Website",
     ct_address_label: "Training location", ct_address_value: "Banzai Fitness (Atakent), 42 Timiryazev St., bldg. 3, Atakent Mall, Almaty 050057",
-    ct_form_name: "Your name", ct_form_phone: "+7 (___) ___-__-__", ct_form_email: "Email (optional)", ct_form_msg: "Message",
-    ct_form_submit: "Send request", ct_success: "Thank you! Your request has been sent.",
     res_kicker: "Real Stories", res_title: "CLIENT RESULTS (BEFORE / AFTER)",
     res_before: "Before", res_after: "After",
     res1_name: "Erzhan, 35", res1_goal: "Goal: Weight loss & body transformation", res1_result: "Result: significant weight loss, improved endurance, and a quality body transformation through an individual training and nutrition program.",
@@ -1044,13 +713,10 @@ const dict = {
     cert2_title: "IRONMAN Certificate", cert2_org: "Wellness Club Luxor · Almaty, 2004",
     cert2_desc: "Master class in fitness and conditioning bodybuilding: a course of educational and practical training in Fitness Coaching under the IRONMAN group programme.",
     cert_note: "Original documents are available for review at an in-person consultation",
-    faq_kicker: "FAQ", faq_title: "FREQUENTLY ASKED QUESTIONS",
-    faq1_q: "Where do personal training sessions with Andrey Nazarov take place in Almaty?",
-    faq1_a: "Individual fitness and bodybuilding sessions take place at Banzai Fitness (Atakent): 42 Timiryazev St., bldg. 3, Atakent Mall, Almaty 050057. The coach fully supervises your exercise technique and builds a step-by-step plan.",
-    faq2_q: "Is the training program suitable for absolute beginners?",
-    faq2_a: "Yes, Andrey has extensive experience working with both professional athletes and beginners in men's and women's fitness. The program is tailored individually to your fitness level and health condition.",
-    faq3_q: "Are nutrition recommendations included in the price?",
-    faq3_a: "Every program includes a detailed nutrition plan, calorie calculation, and macronutrient (protein, fat, carb) balance to guarantee results for muscle gain or effective weight loss/cutting.",
+    srv_more: "Program details →",
+    ft_srv_label: "Services:",
+    ft_link1: "Weight-loss coach",
+    ft_link2: "Muscle-gain coach",
     footer_disclaimer: "Consult a physician before starting training. Results are individual and depend on body specifics and program adherence.",
     footer_rights: "All rights reserved."
   }
@@ -1079,6 +745,57 @@ document.getElementById('langToggle').addEventListener('click', () => {
 });
 
 applyLang('ru');
+</script>
+
+
+<!-- ============ FLOATING WHATSAPP ============ -->
+<style>
+  .wa-float {
+    position: fixed; right: 20px; bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+    width: 60px; height: 60px; border-radius: 50%;
+    background: #25D366; color: #fff;
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 8px 24px rgba(0,0,0,.4);
+    z-index: 55;
+    opacity: 0; visibility: hidden; transform: translateY(24px) scale(.8);
+    transition: opacity .3s ease, transform .3s ease, visibility 0s linear .3s;
+  }
+  .wa-float.show {
+    opacity: 1; visibility: visible; transform: none;
+    transition: opacity .3s ease, transform .3s ease, visibility 0s;
+  }
+  .wa-float.show:hover { transform: scale(1.08); }
+  .wa-float::before {
+    content: ''; position: absolute; inset: 0; border-radius: 50%;
+    background: #25D366; z-index: -1; animation: wa-pulse 2.2s ease-out infinite;
+  }
+  .wa-float svg { width: 32px; height: 32px; }
+  @keyframes wa-pulse { 0% { transform: scale(1); opacity: .55; } 100% { transform: scale(1.7); opacity: 0; } }
+  @media (min-width: 768px) { .wa-float { right: 28px; bottom: 28px; width: 64px; height: 64px; } }
+  @media (prefers-reduced-motion: reduce) { .wa-float, .wa-float.show { transition: none; } .wa-float::before { animation: none; } }
+</style>
+<a id="waFloat" class="wa-float" href="https://wa.me/77012282118?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D1%83" target="_blank" rel="noopener" aria-label="Написать в WhatsApp" tabindex="-1" aria-hidden="true">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+    <path d="M12.004 2c-5.514 0-9.997 4.483-9.997 9.997 0 1.763.462 3.484 1.34 5.001L2 22l5.13-1.335a9.958 9.958 0 0 0 4.874 1.243h.004c5.514 0 9.997-4.483 9.997-9.997C22.005 6.483 17.522 2 12.004 2zm0 18.191h-.003a8.19 8.19 0 0 1-4.17-1.142l-.299-.177-3.045.793.813-2.968-.195-.305a8.18 8.18 0 0 1-1.256-4.4c0-4.524 3.68-8.203 8.208-8.203 2.192 0 4.253.854 5.802 2.404a8.15 8.15 0 0 1 2.403 5.803c0 4.524-3.68 8.195-8.258 8.195z"/>
+  </svg>
+</a>
+<script>
+(function () {
+  var btn = document.getElementById('waFloat');
+  if (!btn) return;
+  var shown = false;
+  function update() {
+    var on = window.scrollY > 300;
+    if (on === shown) return;
+    shown = on;
+    btn.classList.toggle('show', on);
+    btn.setAttribute('aria-hidden', on ? 'false' : 'true');
+    btn.setAttribute('tabindex', on ? '0' : '-1');
+  }
+  window.addEventListener('scroll', update, { passive: true });
+  update();
+})();
 </script>
 
 </body>
